@@ -1,0 +1,1542 @@
+﻿Issue Type,Issue key,Issue id,Summary,Description,Σ Original Estimate,Σ Time Spent,Project key,Project name,Project type,Project lead,Project lead id,Project description,Time Spent,Σ Remaining Estimate,Original estimate,Sprint,Custom field (Atlassian project),Created,Creator,Creator Id
+Bug,CORE-833,13770,Tasks in Trending are not properly aligned,"{panel:bgColor=#deebff}
+Testing Server → Beta
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Business
+[businbeta08@yopmail.com|mailto:businbeta08@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Description:* The tasks are not properly aligned.",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,08/Aug/25 12:56 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Bug,CORE-832,13762,Customer Ratings shows LIBBi Live ,"{panel:bgColor=#deebff}
+Testing Server → Beta
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Developer Workspace
+[devbeta08@yopmail.com|mailto:devbeta08@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Description:* While rating, the text shows LIBBi Live. But we are not Providing LIBBi Live services",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,08/Aug/25 10:33 AM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Story,CORE-831,13733,Search field not working in Chat Management → View Instance,"*Steps to Reproduce:*
+
+# Login as *network* using credentials {{devnm45}}.
+# Go to *Chat Management*.
+# Click on *View Instance*.
+# In the search bar, enter any keyword (e.g., “data”).
+
+*Expected Result:*
+Search results should display matching instances based on the entered keyword.
+
+*Actual Result:*
+Search field is not working — no results are returne
+
+!image-20250808-073406.png|width=1444,height=554,alt=""image-20250808-073406.png""!",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,,,08/Aug/25 8:31 AM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Bug,CORE-830,13731,An indicator needed in Task Requests,"{panel:bgColor=#deebff}
+Testing Server → Beta
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Admin 
+
+admin
+Libbi@321
+{panel}
+
+----
+
+*Description:* There is no indicator that shows which task has been approved or which task has been Rejected there is only filter",,900,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,900,0,,CORE Sprint 2,,08/Aug/25 7:02 AM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Task,CORE-829,13730,Recommended Task Functionality for Task Marketplace,"There are 2 issues with this functionality. 
+1- It takes around 10-15 seconds for this api to return results which is not acceptable
+
+2-It only works for Business because that was the initial idea. But now the Business type functionality is available for Network, Developer & Consumer Roles also. So need you to update this functionality for all roles.",,3600,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,3600,0,,CORE Sprint 2,,08/Aug/25 6:52 AM,Tahir Bilal,638dc41277acd224b3424e9e
+Bug,CORE-828,13729,Refresh Button does not refresh the list in Check Bid Status,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Developer
+[devbeta08@yopmail.com|mailto:devbeta08@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Description:* A bid has been accepted from the LIBBi Admin side. But on Developer side the developer refreshes the list from the top right refresh button, the status of the task does not change. Developer needs to click on check status bids again",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,08/Aug/25 6:42 AM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Story,CORE-827,13715,in random case answer_retrival_analytics_stream/ api failed,"
+
+[https://aiapidev.libbi.co/answer_retrival_analytics_stream/|https://aiapidev.libbi.co/answer_retrival_analytics_stream/]
+
+422 Unprocessable Entity
+
+
+
+{
+    ""query"": ""tell me about fast university"",
+    ""chat_history"": [
+        {
+            ""user"": ""what is fast university"",
+            ""bot"": ""I don't have information about that topic. I can help you with questions about DeepSeek network and our businesses.""
+        },
+        {
+            ""user"": ""tell me about fast university"",
+            ""bot"": ""FAST National University, also known as *FAST-NUCES*, is a prominent higher education institution in Pakistan. It is renowned for its contributions to technology, management sciences, and research. Here's an overview of the university:\n\n- *Campuses*: FAST-NUCES operates five campuses located in Karachi, Lahore, Islamabad, Peshawar, and Chiniot-Faisalabad. Each campus provides a world-class educational environment focused on holistic student development.\n\n- *Academic Programs*: The university offers a wide range of undergraduate, master's, and PhD programs in various disciplines, including computer science, civil engineering, and management sciences. Notably, it offers a Doctor of Philosophy (PhD) in Management Sciences with specializations in management, marketing, finance, human resource management, and technology management.\n\n- *Mission & Vision*: FAST-NUCES aims to be globally recognized as a research institution in Pakistan, producing high-impact graduates. The university is committed to innovation in research and offers diverse academic programs.\n\n- *Facilities & Engagement*: Each campus hosts various student events and research centers and provides facilities like modern research labs, libraries, and recreational amenities. Student engagement is encouraged through chapters like IEEE-NUCES and ACM, which promote practical skills and professional networking.\n\n- *Commitment to Quality*: The university is dedicated to maintaining high standards in teaching, research, and community engagement, with a strong emphasis on quality assurance and international collaboration.\n\nFAST National University stands as a leader in higher education, fostering a dynamic environment for academic excellence and innovation.""
+        },
+        {
+            ""user"": ""Nice progress! Keep it going by selecting a task or typing one in."",
+            ""bot"": ""tell me about fast university""
+        }
+    ],
+    ""task_history"": [
+        {
+            ""user"": ""## Choose Your Preference\n\nTo proceed, kindly select one of the *options listed below*. Each choice represents a different pathway, so consider each carefully in relation to your needs."",
+            ""bot"": ""{\""id\"":\""1\"",\""optionName\"":\""View Data Source(s)\"",\""executableId\"":28674836420,\""key\"":\""training_management:view_datasources\""}""
+        },
+        {
+            ""user"": ""## Adjusting Your Data Source\nIn order to maintain the integrity and reliability of your project, it is crucial to *revise the data source*. This adjustment allows you to align your data more closely with the evolving needs of your analysis or application.\n\n- Review existing data connections.\n- Make precise alterations to enhance data flow."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Accessing Your Historical Data\nThe option to *View History* empowers users to revisit earlier actions within the platform. By utilizing this functionality, you can gain valuable insights into your past performance and behavioral patterns.\n\n- *Insights Offered:* It serves as a repository, organizing your previous activities for easy retrieval, thus aiding in analysis or future planning."",
+            ""bot"": ""skip""
+        },
+        {
+            ""user"": ""## Inspecting the Status of Cron Jobs\nTo ensure that your scheduled jobs are functioning as intended, it is crucial to *view the status of your Cron jobs*. This practice is essential for timely execution and successful task completion across your server environment.\n\n- *Key Elements to Review:*\n  - Execution history and logs\n  - Notifications of any failures or interruptions\n  - Insights for necessary adjustments or optimizations\n"",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Welcome to the Training Manager\nThank you for exploring the capabilities of the Training Manager. This tool leverages *advanced artificial intelligence* to gain a comprehensive understanding of your organization. To enhance its functionality, you may contribute additional knowledge by following the steps outlined below. Please select an option from the list and adhere to the instructions provided for uploading your data source."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""\n\n### Request for Data Source Name\nTo enhance the accuracy of our data management process, please specify the *name of your data source*. This detail is crucial as it enables us to locate and retrieve the relevant data effectively."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Choosing the Best Department to Match Your Data Source\n\nAs you navigate data organization, *opt for the department that best corresponds to the nature and needs of your data source*. This selection not only aids in effective data governance but also contributes to improved decision-making processes throughout the organization."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Specify a Keyword for Enhanced Data Retrieval\nPlease input a *keyword* pertinent to this data source. Doing so plays a crucial role in filtering records effectively, ensuring that you access the most relevant information tailored to your needs."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Access Permissions\nSelect the access permission for this data source with careful consideration: \n- *Business Only* applies restrictions to safeguard sensitive information, making it exclusive to authorized business users. \n- In contrast, *All Users* provides open access, granting the public the ability to engage with the data without any limitations."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Instructions for Input\nPlease provide the URL in the designated field below. Ensure that the link is accurate, as it will be used for further processing."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""\n## Data Source Identification\n\nWe request you to provide the name of your data source. The precise identification of your data source is instrumental in enabling precise data management and facilitating future reference."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Effective Department Alignment\nSelect a department that is most compatible with your datasource's specifics. _Careful consideration of the department's focus_ will enhance data integration and overall project success."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Keyword Specification Request\nIn order to optimize the datahandling process, please articulate a relevant *keyword* for this datasource. This will play a pivotal role in filtering the records, ensuring that you can access the information you require with greater ease."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Access Levels for Data Sources\n\nSelecting the appropriate access for this data source is vital for data security. By choosing {{Business Only}}, you acknowledge that the data is sensitive and accessible only to authorized business personnel. Conversely, selecting {{All Users}} indicates that the data source is open for public access, which may benefit stakeholders and increase data visibility.\n"",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Select Files from Google Drive  \nTo initiate the upload process, please click on the option labeled _Select from Google Drive_. This will allow you to access and choose files stored within your Google account seamlessly."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""\n## Name Your Data Source\nTo continue, _please specify the name of your data source_. Providing the correct name is imperative for ensuring seamless integration of your datasets during the operating process."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Identifying the Right Department for Your Data Source\nSelect a department that aligns best with your data source's characteristics. _This ensures enhanced data utilization and facilitates informed decision-making, ultimately driving better outcomes for the organization._"",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Keyword Specification for Record Retrieval\nFor effective record management, *please submit a keyword* pertaining to this datasource. This step is essential for narrowing down the records, enabling easier access and efficient data evaluation."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Access Control for Data Sources\nWhen determining the accessibility of this data source, please note the following classifications:\n- *Business Only*: This signifies that the data contained within is sensitive and strictly reserved for internal business use. It remains inaccessible to anyone outside the organization.\n- *All Users*: Conversely, opting for this designation indicates that the data source is publicly available, allowing unrestricted access to any user.\n\n## Categorization of Data Access Levels\nIn considering the appropriate access for this data source, the following distinctions should be kept in mind:\n- *Business Only*: Designated as sensitive information, this option restricts access exclusively to authorized business personnel, thereby enhancing data security and confidentiality.\n- *All Users*: Selecting this option allows for open accessibility, which means that this source of information can be viewed or utilized by anyone in the public domain.\n\n## Access Permissions Overview\nAssessing the access levels for this data source involves understanding its intended audience:\n- *Business Only*: This category confirms that the data is deemed sensitive, allowing access solely to business stakeholders, ensuring regulatory compliance and data protection.\n- *All Users*: This designation implies that the data source is meant for broader reach, granting access to the general public without restrictions.\n\n## Data Source Access Classification\nWhen selecting the appropriate access parameters for this data source, consider the following:\n- *Business Only*: Under this setting, the data is classified as sensitive, making it exclusively accessible to business-related entities for confidentiality and security purposes.\n- *All Users*: On the other hand, this option denotes that the data source is open for public inquiry, enabling any user to freely access the information contained within.\n\n## Understanding Data Source Accessibility\nEstablishing the right access level for this data source is crucial. Please contemplate these two classifications:\n- *Business Only*: This status reveals that the data is sensitive, restricting access purely to business personnel to safeguard its integrity and confidentiality.\n- *All Users*: This alternative suggests that the data is designed for a broader audience, providing unrestricted access to any individual wishing to utilize the information."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""### Action Needed: File Selection\n\nWe kindly request you to *identify and select* the file located below. This action is pivotal for advancing your request in a timely manner and achieving the desired outcome."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Data Source Identification\n\nTo proceed with the current task, *please specify the name of the data source* you wish to utilize. This information is essential for ensuring accurate data processing and management."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Identify the Most Suitable Department\nIt is essential to select a department that is the best fit for the datasource at hand. This thoughtful decision will facilitate better data integration, ultimately leading to more effective analysis and reporting."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Importance of Keyword Input\nFor effective data management, please insert a relevant keyword into this datasource field. This will *aid in refining your search options*, ensuring that the records retrieved are closely aligned with your needs and expectations."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Access Permissions for Data Sources\n\nTo select the appropriate access for this data source, consider the implications of its classification. *Choosing* {{Business Only}} indicates that this data is sensitive and should be restricted strictly to business personnel. In contrast, selecting {{All Users}} allows for _public accessibility_, meaning anyone can access this data source without restrictions."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""#### File Upload Instruction\nFor further progress, please identify and select the relevant file from the list presented below. This action is vital as it directly impacts the functionalities that will follow."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Request for Data Source Identification\nIn order to proceed effectively, *please specify the name of your data source*. This information is crucial for ensuring accurate data integration and analysis."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Aligning Data Sources with Departments\nIt is important to identify a department that fits the selected *data source* seamlessly. Doing so not only supports operational efficiency but also ensures that the department can make informed decisions based on data insights. _Assess how the data complements ongoing departmental initiatives._"",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Keyword Entry Required\nPlease provide a specific keyword associated with this datasource. By doing so, you facilitate a more refined search of the records, thereby improving the accuracy of the information obtained."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""\n## Choosing Access Permissions for Data Sources\nIt is essential to carefully select the access configuration for this data source:\n- *Business Only*: This implies that the data is considered confidential and can only be accessed by designated business staff.\n- *All Users*: With this choice, the data becomes openly available to all users, expanding its accessibility significantly."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Action Needed: File Selection \n\nFor the next steps in this procedure, *please identify and select the file* indicated below. It is important that you make a choice to ensure accurate processing of your request."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Action Needed: Specify Data Source\nWe require you to *indicate the name* of your data source. This action is integral to our workflow, as it will guide our understanding and handling of the data, significantly influencing the outputs generated during our analysis."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Select an Appropriate Department\nIt is imperative to *identify* a department that aligns effectively with the characteristics and requirements of the datasource. By doing so, you can ensure that the integration process is both seamless and efficient, ultimately leading to improved data management.\n\n- *Considerations*:\n  - Compatibility with the datasource\n  - Support for data handling processes"",
+            ""bot"": """"
+        },
+        {
+            ""user"": {
+                ""Rephrased version 1 with markdown formatting"": ""## Keyword Entry for Data Source\n\nTo optimize the filtering of records within this data source, *please provide a relevant keyword*. This keyword will serve as a reference point, ensuring that only the most pertinent records are displayed.""
+            },
+            ""bot"": """"
+        },
+        {
+            ""user"": ""## Data Source Access Selection\nTo determine the accessibility of this data source, you have two options to consider: \n- *Business Only*: This setting indicates that the data is classified as sensitive and access is restricted solely to members within the business. \n- *All Users*: Opting for this setting allows for public accessibility to the data, making it available to a wider audience."",
+            ""bot"": """"
+        },
+        {
+            ""user"": ""\n## Important: File Choice Needed  \nTo move forward, please *pick a file* from the selection provided. This action is imperative for aligning with the required protocols and achieving the desired outcomes."",
+            ""bot"": """"
+        }
+    ],
+    ""libbi_parent_id"": 1228,
+    ""libbi_parent_role"": ""network"",
+    ""task_response"": """",
+    ""end_user"": ""business""
+}
+
+
+
+response:
+
+----
+
+{
+    ""detail"": [
+        {
+            ""type"": ""string_type"",
+            ""loc"": [
+                ""body"",
+                ""task_history"",
+                32,
+                ""user""
+            ],
+            ""msg"": ""Input should be a valid string"",
+            ""input"": {
+                ""Rephrased version 1 with markdown formatting"": ""## Keyword Entry for Data Source\n\nTo optimize the filtering of records within this data source, *please provide a relevant keyword*. This keyword will serve as a reference point, ensuring that only the most pertinent records are displayed.""
+            }
+        }
+    ]
+}",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,07/Aug/25 3:35 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Story,CORE-826,13714,In Admin panel: Changes made in inactive Task Manager are not being saved.,,,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,07/Aug/25 3:27 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Story,CORE-825,13713,in admin when we go to  task manager and click on the task name or logo  it's screen is black,"* login as admin
+* go to task manage
+
+
+
+Current:
+
+* logo click screen black 
+* task name click screen black
+* price should not be clickable
+!image-20250707-142357.png|width=1406,height=540,alt=""image-20250707-142357.png""!
+!image-20250707-142353.png|width=1576,height=709,alt=""image-20250707-142353.png""!",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,07/Aug/25 3:22 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Story,CORE-824,13712,Speaker icon is not display in the task question and other input fields?,"!image-20250507-131621.png|width=1508,height=639,alt=""image-20250507-131621.png""!",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,,,07/Aug/25 2:14 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Bug,CORE-823,13711,Scroller Issue,"*Description:* The scroller sometimes does not takes the user to the required field or destination. e..g When we sign up multiple users witht the help of prompt
+
+*Steps:*
+*1.* Search keyword sign up.
+2. Select All user.
+
+*Currently*: When we enter fields scroller does not appear",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,07/Aug/25 1:54 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Bug,CORE-822,13710,Bid Closed from Admin but another developer is able to bid ,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Developer
+
+[dev1@yopmail.com|mailto:dev1@yopmail.com]
+[Libbi@321|mailto:Libbi@321]
+{panel}
+
+----
+
+*Description:* A bid was rejected from Developer A and the Task was closed for bidding, but on Developer B the Task was still visible and was able to bid on the closed task.
+",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,07/Aug/25 1:42 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Bug,CORE-821,13709,Bid Status Filter is Not functional,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+----
+
+*Description:* The Bid filters are not functional in Task Requests. ",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,07/Aug/25 1:28 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Subtask,LTW-131,13708,Create Backend Endpoint,"* Build an API endpoint that processes CV files (PDF/DOC/DOCX) and returns structured JSON.
+* Accept a file URL (PDF/DOC/DOCX) from the frontend.
+* Download the file using a {{GET}} request.
+* Extract text using a suitable Python library (e.g., {{PyMuPDF}}, {{pdfplumber}}, or {{python-docx}}).
+* Use OpenAI’s API to generate the JSON format:
+** Craft a well-defined prompt.
+** Include the extracted text in the request.
+* Return the resulting JSON to the frontend.",,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LTW Sprint 2,,07/Aug/25 12:46 PM,Malik Abdullah,712020:26cccc22-731c-4cd4-8b2f-c3940fbc84b7
+Subtask,LTW-130,13706,Define JSON Structure,Coordinate with the frontend team to obtain the exact JSON format required for CV data.,,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LTW Sprint 2,,07/Aug/25 12:45 PM,Malik Abdullah,712020:26cccc22-731c-4cd4-8b2f-c3940fbc84b7
+Story,LTW-129,13704,(AI) Convert CV to JSON fromat,,,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LTW Sprint 2,,07/Aug/25 12:44 PM,Malik Abdullah,712020:26cccc22-731c-4cd4-8b2f-c3940fbc84b7
+Story,CORE-820,13703,task published api failed through curl based task,"Step:
+
+* login as stm Libbi@321
+
+[https://apidev.libbygo.com/api/task?newApproach=true|https://apidev.libbygo.com/api/task?newApproach=true]
+
+{
+    ""link"": ""[https://libbystorageacc.blob.core.windows.net/dev/1754566684071blob?sv=2024-11-04&st=2025-08-07T11%3A38%3A04Z&se=2025-08-07T12%3A38%3A04Z&sr=b&sp=r&sig=AQsTyzhUQdrrIpdupY5Po%2BvW07GOQHGR5ddr9Z6PnSM%3D|https://libbystorageacc.blob.core.windows.net/dev/1754566684071blob?sv=2024-11-04&st=2025-08-07T11%3A38%3A04Z&se=2025-08-07T12%3A38%3A04Z&sr=b&sp=r&sig=AQsTyzhUQdrrIpdupY5Po%2BvW07GOQHGR5ddr9Z6PnSM%3D]"",
+    ""generalScripts"": [
+        {
+            ""predefined_questions"": ""Provide the HTML content to be processed."",
+            ""field_type"": 123,
+            ""field_name"": ""html"",
+            ""validations"": null,
+            ""compulsory"": true,
+            ""is_public"": false,
+            ""options"": []
+        },
+        {
+            ""predefined_questions"": ""Specify the user ID associated with this request."",
+            ""field_type"": 123,
+            ""field_name"": ""user_id"",
+            ""validations"": null,
+            ""compulsory"": true,
+            ""is_public"": false,
+            ""options"": []
+        },
+        {
+            ""predefined_questions"": ""Is the user active?"",
+            ""field_type"": 14,
+            ""field_name"": ""is_active"",
+            ""validations"": null,
+            ""compulsory"": true,
+            ""is_public"": false,
+            ""options"": []
+        },
+        {
+            ""predefined_questions"": ""Select the category for this request."",
+            ""field_type"": 111,
+            ""field_name"": ""category"",
+            ""validations"": null,
+            ""compulsory"": true,
+            ""is_public"": false,
+            ""options"": []
+        }
+    ]
+}
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE1OSwicGFyZW50QnVzaW5lc3NJZCI6bnVsbCwicGFyZW50TmV0d29ya0lkIjpudWxsLCJpYXQiOjE3NTQ1NjYyNzksImV4cCI6MTc1NDY1MjY3OX0.KyLFoTGv6sNFJhhzHbTQMZK-9aBUAtu-feX7lXJY-MQ",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,07/Aug/25 12:43 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Task,LC-129,13702,(FE) Frontend Ai Assistant and search fixes,"# User name should be visible in the AI Assistant.
+# The last message should be displayed in the AI Assistant.
+# Conversations should appear in the *Recent Communication* section.
+# The search should work without requiring a conversation to be selected.",,,LC,Libbi Communicator,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,,,LC Sprint 2,,07/Aug/25 12:31 PM,Zaheer Ahmad,712020:c47952e0-4f16-47eb-84da-f62305752d58
+Bug,CORE-819,13701,Business Account Management Prices for Inchannel Admin,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Business
+[business07@yopmail.com|mailto:business07@yopmail.com]
+Libbi@321
+
+Network
+[network123@yopmail.com|mailto:network123@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Description:* The Revenue genereated from the Business is displayed in Business Account Management on Network side, but does not display on LIBBi Admin",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,07/Aug/25 12:28 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Story,CORE-818,13700,task are not search through prompt,"q1: i want to generate daigram    false
+
+q2: i want load daigram generate  false
+
+q3: i want load daigram generate task   false
+
+q4 :  Diagram generator     true
+
+!image-20250507-110115.png|width=1493,height=731,alt=""image-20250507-110115.png""!",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,07/Aug/25 11:57 AM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Story,CORE-817,13699,No Confirmation Message on signup Manual Network ,"*Steps:*
+
+# Login as Network    devnm43  Libbi@321
+# Go to *Business Network Management*
+# Click on *Enter Manual Network*
+
+*Current Behavior:*
+No message is displayed in yopmail.",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,07/Aug/25 11:17 AM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Story,CORE-816,13698,"When accessing the consumer page via business membership, the network logo is not displayed on the consumer page.","!image-20250507-101059.png|width=1493,height=612,alt=""image-20250507-101059.png""!",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,07/Aug/25 11:10 AM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Subtask,CORE-815,13697,Chat Management Download Button UX issue,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Business
+[business07@yopmail.com|mailto:business07@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Description:* In Chat Management, the download list user experience is not good enough as the list opens downwards, and there is alot of white space when only one session is maintained.",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,07/Aug/25 10:30 AM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Bug,CORE-814,13666,Rebidding after Bid is closed from Admin,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+----
+
+*Description:* A Bid has been rejected with feedback, the admin closes the bidding. After that the developer rebids. The bid shows even after the bid has been closed.",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,06/Aug/25 2:26 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Story,LL-3,13664,Prepare a development plan and list the tools/technologies required for implementing the system.,,,,LL,Libbi Live,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LL Sprint 1,,06/Aug/25 1:57 PM,Malik Abdullah,712020:26cccc22-731c-4cd4-8b2f-c3940fbc84b7
+Story,LL-2,13663,R&D. Check if the number of pooled phone numbers can be scaled up or down based on traffic and requirements.,,,,LL,Libbi Live,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LL Sprint 1,,06/Aug/25 1:56 PM,Malik Abdullah,712020:26cccc22-731c-4cd4-8b2f-c3940fbc84b7
+Story,CORE-813,13657,"Mid search: when we search random keyword ""d"" random business are display but their are no business in the network","*Mid Search Issue:*
+When searching with a random keyword like {{""d""}}, the system displays unrelated/random businesses, even though no such businesses exist in the current network.
+
+*Expected Behavior:*
+Only businesses that are actually part of the current network should be displayed in the search results.
+
+*Steps to Reproduce:*
+
+# Login as Network:
+*Username:* {{devnm43}}
+*Password:* {{Libbi@321}}
+# In the medium search bar, enter the keyword: {{""d""}}
+# Press the *Enter* key.
+
+*Current Behavior:*
+
+* The chatbot displays a list of random businesses that are *not part of the network*.
+
+
+
+!image-20250806-123652.png|width=1670,height=862,alt=""image-20250806-123652.png""!",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,06/Aug/25 1:34 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Bug,CORE-812,13654,Concurrent Approval of Bids,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Developer
+[devaug1@yopmail.com|mailto:devaug1@yopmail.com]
+Libbi@321
+
+Developer
+[dev1@yopmail.com|mailto:dev1@yopmail.com]
+[Libbi@321|mailto:Libbi@321]
+{panel}
+
+----
+
+*Description:* The Admin can approve two bids at a single time and shows a taost message “Bid accepted Successfully“. But on the developers side it is displayed as rejected.",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,06/Aug/25 1:00 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Story,LC-128,13653,Make a Product Requirement Document based of requirements given by Daniel,,,,LC,Libbi Communicator,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,,,LC Sprint 2,,06/Aug/25 12:53 PM,Malik Abdullah,712020:26cccc22-731c-4cd4-8b2f-c3940fbc84b7
+Story,CORE-811,13652,Task Not Searchable via Task Title Prompt,"* *Issue*: Tasks are *not appearing in search results* when searched using the *task title* via prompt input. But it's searched when we type “I want to load lead generation task.”
+* *Expected Behavior*: Typing keywords or full task titles or task descriptions in the prompt should return *matching tasks* in the results.
+* Search appears to be broken or using incorrect criteria.
+
+h3. *Behavior*:
+
+* 
+** Relevant tasks are not found.search via tittle
+** Search appears to be broken or using incorrect criteria.
+
+h3. 
+
+!image-20250806-113716.png|width=1612,height=700,alt=""image-20250806-113716.png""!",,5400,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,5400,0,,CORE Sprint 2,,06/Aug/25 12:34 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Bug,CORE-810,13651,JSON Schema takes time to load after sign up,"*Description:* Sign up a business, network the JSON schema takes more than 4-5 seconds some times
+
+",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,06/Aug/25 12:20 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Story,CORE-809,13650,remove closing message after rating card when we select continue button,"* log in as developer devdp40   Libbi@321
+* open consumer page
+* Execute the customer rating task
+* Click on the view rating
+* Click on the rating top left or view rating
+
+Current: 
+
+remove closing message after rating card when we select continue button
+
+!image-20250806-110151.png|width=1627,height=729,alt=""image-20250806-110151.png""!",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,06/Aug/25 11:59 AM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Bug,CORE-808,13649,Bid Approval Inconsistency When Rebid Is Submitted by Previously Rejected Developer,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Developer Workspace
+Developer 1
+[devaug1@yopmail.com|mailto:devaug1@yopmail.com]
+Libbi@321
+
+Developer
+[dev1@yopmail.com|mailto:dev1@yopmail.com]
+[Libbi@321|mailto:Libbi@321]
+{panel}
+
+----
+
+*Description:* When two developers (Dev1 and Dev2) place bids on the same task, the system allows the admin to reject Dev1’s bid (with feedback) and approve Dev2’s bid. However, if Dev1 re-submits a new bid for the same task, the admin is able to approve it as well.
+This creates inconsistency since a task should ideally only have one approved developer bid.
+
+----
+
+*Steps to Reproduce:*
+
+# Log in as Developer 1 (Dev1) and place a bid on a task.
+# Log in as Developer 2 (Dev2) and place a bid on the same task.
+# Log in as Admin, reject Dev1’s bid with feedback.
+# Approve Dev2’s bid for the task.
+# Log back in as Dev1, re-submit a bid for the same task.
+# Log in as Admin again, approve Dev1’s rebid.
+
+----
+
+*Actual Result:*
+Both Dev1 and Dev2 bids are approved for the same task.
+
+*Expected Result:*
+Once a bid is approved for a task, additional bids from other developers (or rebids from previously rejected developers) should not be allowed to be approved for the same task.",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,06/Aug/25 11:47 AM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Story,CORE-807,13648,"Website list Scraping & Integration Issues: URL, Logo, and Knowledge Base Failures","[https://www.deepseek.com/en|https://www.deepseek.com/en|smart-link]    
+
+* When adding or scraping website URLs, the *logo is not being fetched*.   devnm43 Libbi@321
+
+[https://www.aderant.com/|https://www.aderant.com/]
+* logo is not scraped for this website *Devnm45*    Libbi@321",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,06/Aug/25 11:21 AM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Bug,CORE-806,13647,Email Inputfield placeholder,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+----
+
+*Description:* The email inputfield seems to be not correct, “Awaiting for next input“ shall be changed to “Enter your Email Address e.g. ab[c@gmail.com“.|mailto:abc@gmail.com]
+",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,06/Aug/25 10:47 AM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Story,CORE-805,13645,Wrong task are loading through prompt,"* *Steps to Reproduce*:
+*# Go to the *landing page* on *Beta*.
+*# Use the *prompt search* with the keyword: {{""sigin""}} (intentional typo or test input).
+* *Current Behavior*:
+** Incorrect/unrelated tasks are being loaded.
+** Upon selecting the *""Yes""* option from the result, the *app crashes*.
+* *Expected Behavior*:
+** Only tasks relevant to the *""signin""* prompt (even with slight typos) should load.
+** Selecting ""Yes"" should proceed without crashing the app.
+
+!image-20250806-094128.png|width=1700,height=701,alt=""image-20250806-094128.png""!",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,06/Aug/25 10:38 AM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Subtask,CORE-804,13644,Sub User Tasks does not display in prompt input field,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Business Sub User
+username: businessusr060
+password: rTRcCfY%
+{panel}
+
+----
+
+*Description:* The tasks do not display in slash command list in the prompt, while the tasks are shown in the tasks list.
+
+----
+
+*Steps:*
+
+# Create a sub user from Buisness.
+# In user management, assign / permit Tasks to the Sub User.
+# Login the sub user created.
+# The tasks are shown in Tasks side bar
+
+----
+
+*Expected:* The slashs command must show the tasks that are already granted from Parent Business",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,06/Aug/25 10:37 AM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Story,CORE-803,13642,sidebar hover effect when we go for selection,"sidebar hover effect when we go for selection, which is currently use in the Top tabs
+
+!image-20250806-092455.png|width=1688,height=871,alt=""image-20250806-092455.png""!",,900,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,900,0,,CORE Sprint 2,,06/Aug/25 10:24 AM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Story,LXV-3,13641,Automation and Integration Workflow Document,Create a Plan for AMS360 Integration and Automation Workflow along with estimated timelines and milestones.,57600,,LXV,Libbi x Vertafore,software,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd,,,57600,57600,LXV Sprint 1,,06/Aug/25 8:49 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Subtask,CORE-802,13640,User Management Payment Mangement ,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Business 
+[business060@yopmail.com|mailto:business060@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Description:* The user management displays Payment Management permissions on Business side",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,06/Aug/25 8:36 AM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Bug,CORE-801,13638,Admin is not able to Accept / Reject Bids,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Admin 
+username: admin
+password: Libbi@321
+{panel}
+
+----
+
+*Description:* The admin is not able to Approve, Reject Bids.
+
+----
+
+*Payload:*
+{
+    ""url"": ""[https://apidev.libbygo.com/api/bidding/72/approve""|https://apidev.libbygo.com/api/bidding/72/approve%22],
+    ""header"": {
+        ""Authorization"": ""eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsInBhcmVudEJ1c2luZXNzSWQiOm51bGwsInBhcmVudE5ldHdvcmtJZCI6bnVsbCwiaWF0IjoxNzU0MzEyMjIzLCJleHAiOjE3NTQzOTg2MjN9.VqoevgzM2T8v89HKtM3uzr6f4YD2XbHVWS8fzfi-eOs""
+    },
+    ""requestType"": ""POST"",
+    ""body"": {}
+}
+
+*Response*
+{""message"":""Error from external API"",""error"":""Authorized token required""}",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,06/Aug/25 7:46 AM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Story,LC-127,13636,(FE) AI Functions,,14400,10800,LC,Libbi Communicator,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,10800,0,14400,LC Sprint 2,,06/Aug/25 7:21 AM,Zaheer Ahmad,712020:c47952e0-4f16-47eb-84da-f62305752d58
+Story,LC-126,13635,(FE) Fix Stats Card dropdown,,1800,1800,LC,Libbi Communicator,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,1800,0,1800,LC Sprint 2,,06/Aug/25 7:19 AM,Zaheer Ahmad,712020:c47952e0-4f16-47eb-84da-f62305752d58
+Story,LC-125,13634,(FE) Show chat name in AI Assistant during auto-reply and summarizing,,3600,2700,LC,Libbi Communicator,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,2700,900,3600,LC Sprint 2,,06/Aug/25 7:17 AM,Zaheer Ahmad,712020:c47952e0-4f16-47eb-84da-f62305752d58
+Story,LTM-185,13632,Fitness Centre Assistant,"Gives class schedules, trainer bios, membership options, and signs people up for sessions or tours.",28800,,LTM,Libbi Task Marketplace,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,28800,28800,Sprint 4,,06/Aug/25 6:49 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LTM-184,13631,Interview Evaluation Tool,"*Overview:* Provides structured assessment frameworks and scoring systems to standardize candidate evaluation across all interviewers and positions.
+
+*Core Features:*
+
+* Customizable evaluation rubrics tailored to specific roles and competencies
+* Real-time scoring interface accessible via mobile and desktop devices
+* Standardized rating scales with detailed behavioral anchors
+* Automated bias detection and interviewer calibration recommendations
+* Comparative analysis tools for ranking candidates against each other
+* Integration with hiring workflows and decision-making processes
+
+*Example Prompts:*
+
+* ""Create an evaluation rubric for software engineering interviews focusing on technical skills.""
+* ""Generate comparative scorecards for the final three candidates.""
+* ""Analyze interviewer scoring patterns to identify potential bias.""
+* ""Produce a hiring recommendation based on aggregated evaluation scores.""",28800,,LTM,Libbi Task Marketplace,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,28800,28800,Sprint 4,,06/Aug/25 6:40 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LTM-183,13630,Coupon Codes - Consumer Side,"* View all *currently active* coupon codes you can use right now
+* Discover the *latest and most recent* discount offers
+* *Filter coupons* by time: this week, this month, valid until or ending in a specific month
+* Ask in *natural language* – e.g., “Any deals valid till December?”
+* Get *clear redemption instructions* to apply coupons easily at checkout
+
+*Workflow Diagram:*
+
+
+!image-20250806-051357.png|width=1012,height=532,alt=""image-20250806-051357.png""!",28800,600,LTM,Libbi Task Marketplace,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,600,28200,28800,Sprint 4,,06/Aug/25 6:00 AM,Abdul Rafay Mughal,712020:f32f62b9-9abe-466c-9f37-508e37f1bba5
+Story,CORE-800,13597,suggest task :  task title should be captilize ||   remove description limit,"* task title should be captilize
+* discription is not accepted upto 2 line or 20-30 charecter
+!image-20250805-135155.png|width=1654,height=785,alt=""image-20250805-135155.png""!",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,05/Aug/25 2:50 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Story,CORE-799,13583,network admin rating is display in the network business consumer page,"The Network Admin's rating is incorrectly appearing on the Network Business Consumer page. It should not be visible there
+
+
+
+Steps:
+
+* login as network   
+
+h5.         devnm40
+
+* open network business consumer 
+* Execute rating task
+* click on view rating
+
+Current  
+
+* The Network Admin's rating is incorrectly appearing on the Network Business Consumer page. It should not be visible there
+
+Expected:
+
+Network rating should not be displayed in the admin side
+
+!image-20250805-111300.png|width=1651,height=804,alt=""image-20250805-111300.png""!",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,05/Aug/25 12:08 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Task,CORE-798,13582,Figma Design- Need updated designs for Developer and Consumer Users.,,,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,05/Aug/25 10:45 AM,Tahir Bilal,638dc41277acd224b3424e9e
+Task,CORE-797,13581,Need to also scrape images in document. probably upgrade the gpt model,,,14400,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,14400,0,,CORE Sprint 2,,05/Aug/25 10:40 AM,Tahir Bilal,638dc41277acd224b3424e9e
+Task,CORE-796,13580,Need to have time taken to scrape a data source in doc_status api,,,14400,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,14400,0,,CORE Sprint 2,,05/Aug/25 10:40 AM,Tahir Bilal,638dc41277acd224b3424e9e
+Story,LTM-182,13579,Interview Feedback,"*Overview:* AI-powered agent that facilitates the collection, organization, and analysis of interview feedback from multiple interviewers.
+
+*Core Features:*
+
+* Collects standardized feedback from interviewers via customizable forms
+* Supports anonymous or identified feedback submission
+* Aggregates feedback from multiple interviewers into unified reports
+* Performs sentiment and keyword analysis to highlight strengths and concerns
+* Flags inconsistent or conflicting feedback for further review
+* Enables rating and ranking of candidates based on feedback data
+
+*Example Prompts:*
+
+* ""Send feedback request to all interviewers for candidate John Smith.""
+* ""Show me the aggregated interview feedback report for the marketing manager role.""
+* ""Flag any conflicting feedback comments.""
+* ""Generate candidate rankings based on interviewer scores.""
+
+----
+
+h4. *Workflow:*
+
+!Mermaid Chart - Create complex, visual diagrams with text. A smarter way of creating diagrams.-2025-08-06-065945.png|width=3166,height=3840,alt=""Mermaid Chart - Create complex, visual diagrams with text. A smarter way of creating diagrams.-2025-08-06-065945.png""!",28800,4200,LTM,Libbi Task Marketplace,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,4200,24600,28800,Sprint 4,,05/Aug/25 10:35 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LTM-181,13578,Coupon Codes - Business Side,"* Helps businesses *create new coupon campaigns* with custom codes, discounts, and validity periods.
+* Allows users to *list existing campaigns* with optional filters like active, expired, or by date.
+* Enables *deletion of individual campaigns* by name or tag.
+* Supports *batch deletion of multiple campaigns* at once.
+* Interacts conversationally to *collect missing information step-by-step* before executing any action.
+
+*Workflow Diagram:*
+
+!image-20250805-094220.png|width=895,height=631,alt=""image-20250805-094220.png""!",28800,1800,LTM,Libbi Task Marketplace,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,1800,27000,28800,Sprint 4,,05/Aug/25 10:34 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,CORE-795,13577,recomemded tasks are no displaying in the cards ,"* 
+
+
+
+!image-20250805-093312.png|width=1616,height=626,alt=""image-20250805-093312.png""!",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,05/Aug/25 10:32 AM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Story,LPM-74,13576,Flow Diagram and Technical documentation for Costing,,115200,14400,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,14400,100800,115200,LPM Sprint 1,,05/Aug/25 10:24 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LPM-73,13575,Flow Diagram and Technical documentation for M2M (Merchant to Merchant),"Define the complete transaction flow between merchants within the Libbi platform. Document how funds are initiated, transferred, recorded, and settled between two merchants. Include:
+
+* Pre-conditions for initiating M2M transfers
+* Approval mechanisms
+* Roles and permissions
+* Audit trail and logging requirements
+* Notifications and post-settlement updates
+*Acceptance Criteria:*
+* M2M flow diagram completed
+* Edge cases and security validations documented
+* Flow added to platform architecture docs
+* Peer-reviewed and uploaded to Confluence.",115200,14400,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,14400,100800,115200,LPM Sprint 1,,05/Aug/25 10:22 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LPM-72,13574,Flow Diagram and Technical documentation for Payroc,"Create a detailed flow diagram and accompanying technical documentation for the Payroc integration in Libbi. The diagram should capture key stages such as tokenization, authorization, capture, settlement, refund, and error handling. Documentation should outline:
+
+* API interactions
+* Request/response structures
+* Security considerations
+* Key actors (Consumer, Merchant, Admin)
+* Edge cases and failure scenarios
+*Acceptance Criteria:*
+* Flow diagram created and reviewed by the team
+* Documentation uploaded to Confluence
+* Covers both successful and failed transaction flows
+* Reviewed and approved by Dev + QA leads",115200,10800,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,10800,104400,115200,LPM Sprint 1,,05/Aug/25 10:21 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LTM-180,13566,Accounting & Tax Agent,"Explains tax prep services, gathers client details, books calls, and shares document upload links.",43200,,LTM,Libbi Task Marketplace,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,43200,43200,Sprint 4,,05/Aug/25 9:04 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LTM-179,13565,Event Planning and Private Dining Consumer Side,"*Overview:* Specialized system for managing private events, special occasions, and exclusive dining experiences with customized service and coordination.
+
+*Core Features:*
+
+* Event booking and coordination with custom menu planning and pricing
+* Private dining room management and reservation coordination
+* Special occasion planning including decorations, entertainment, and special requests
+* Guest management with dietary restrictions and preference tracking
+* Staff coordination for specialized service and event execution
+* Event profitability analysis and package pricing optimization
+
+*Integrations Needed:*
+
+* Calendar systems for private dining room scheduling
+* Customer relationship management for guest preference tracking
+* Inventory management for special event supplies and decorations
+* Payment processing for event deposits and final billing
+
+*Example Prompts:*
+
+* ""Book the private dining room for an anniversary celebration next month.""
+* ""Plan a custom menu for the corporate dinner event for 25 guests.""
+* ""Coordinate staff assignments for the wine tasting event tomorrow.""
+* ""Send event confirmation and menu details to the birthday party client.""",28800,,LTM,Libbi Task Marketplace,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,28800,28800,Sprint 4,,05/Aug/25 8:58 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LTM-178,13564,Event Planning and Private Dining Business Side,"*Overview:* Specialized system for managing private events, special occasions, and exclusive dining experiences with customized service and coordination.
+
+*Core Features:*
+
+* Event booking and coordination with custom menu planning and pricing
+* Private dining room management and reservation coordination
+* Special occasion planning including decorations, entertainment, and special requests
+* Guest management with dietary restrictions and preference tracking
+* Staff coordination for specialized service and event execution
+* Event profitability analysis and package pricing optimization
+
+*Integrations Needed:*
+
+* Calendar systems for private dining room scheduling
+* Customer relationship management for guest preference tracking
+* Inventory management for special event supplies and decorations
+* Payment processing for event deposits and final billing
+
+*Example Prompts:*
+
+* ""Book the private dining room for an anniversary celebration next month.""
+* ""Plan a custom menu for the corporate dinner event for 25 guests.""
+* ""Coordinate staff assignments for the wine tasting event tomorrow.""
+* ""Send event confirmation and menu details to the birthday party client.""",28800,,LTM,Libbi Task Marketplace,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,28800,28800,Sprint 4,,05/Aug/25 8:57 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LL-1,13527,Libbi Live Scope Discussion and Finalisation,"*Meeting Summary: Certified Live Agent & Messaging Strategy*
+
+# *First Meeting with Daniel*
+#* *Discussion*: The concept of a _Certified Live Agent_ was introduced and initially approved by the admin.
+#* *Decision*: The idea was later put on hold. It was decided that *only live agents would be used*, excluding AI agents.
+#* *Action*: R&D was initiated on integrating *SMS* and *WhatsApp* messaging.
+# *Second Meeting*
+#* *Outcome of R&D*: Functional modules were defined based on the research.
+#* *Challenge Identified*: Messaging via SMS and WhatsApp faced technical blockades, requiring further exploration.
+# *Third Meeting*
+#* *Discussion*: Potential solutions for the blockades were presented.
+#* *Feedback*: All proposed solutions were *rejected*. Daniel advised further in-depth R&D.
+#* *New Policy*: It was decided that *agents will no longer use personal numbers*. Instead, a *single business number* will be used for customer support.
+# *Post-R&D Progress*
+#* *Solution Proposed*: A pooling mechanism using *Twilio’s SMS APIs* and *number pools* was identified as a viable approach.
+#* *Next Step*: A follow-up meeting is pending to review and finalize the proposed Twilio-based solution.",,,LL,Libbi Live,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LL Sprint 1,,04/Aug/25 1:04 PM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Story,CORE-794,13526,In developer workspace rating card is inconsistent ,"Steps 
+
+* login as developer devdp40   Libbi@321
+* open consumer page 
+* execute the customer rating task 
+* Click on the view rating
+* click on the rating top left or view rating
+
+!image-20250804-115359.png|width=1655,height=807,alt=""image-20250804-115359.png""!",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,04/Aug/25 12:52 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Story,LC-124,13525,HTML Search Dropdown,,10800,9000,LC,Libbi Communicator,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,9000,1800,10800,LC Sprint 2,,04/Aug/25 12:23 PM,Zaheer Ahmad,712020:c47952e0-4f16-47eb-84da-f62305752d58
+Story,CORE-793,13523,"When we open Marketplace tasks and click on 'Bid on Tasks  Development', the tasks list is not rendering","*Steps to Reproduce:*
+
+# Log in as a *Developer*.    devdp40 Libbi@321
+# Click on *Marketplace* from the main menu.
+# Navigate to *Platform Management*.
+# Click on *Bid on Tasks – Development*.
+
+*Current Behavior:*
+The tasks does not render when the '*Bid on Tasks Development'* option is clicked.",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,04/Aug/25 12:22 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Subtask,LPM-71,13522,Recommendation to users depending upon there usage.,,,,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LPM Sprint 1,,04/Aug/25 11:27 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Subtask,LPM-70,13520,Revenue share ,,,,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LPM Sprint 1,,04/Aug/25 11:27 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Subtask,LPM-69,13518,CI/CD,,,,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LPM Sprint 1,,04/Aug/25 11:27 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Subtask,LPM-68,13516,"Third party services, deployemnt cost","Develop logic to analyze users’ service usage and suggest cost-optimization recommendations. This could include suggestions like choosing cheaper APIs, switching deployment tiers, or consolidating services.
+*Acceptance Criteria:*
+
+* Usage history tracked and processed
+* Recommendation engine logic implemented
+* Admin/Business user can view suggestions
+* Feedback loop to improve recommendations over time",,,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LPM Sprint 1,,04/Aug/25 11:27 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Subtask,LPM-67,13514,obtaining the resources utilized by task,,,,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LPM Sprint 1,,04/Aug/25 11:21 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LPM-65,13511,Costing module > task initial run flow,"Define and implement the initial flow to calculate costing when a task is run. This will serve as the foundation for all costing estimations and billing records.
+Break into sub-tasks:
+
+* Obtain resources utilized by each task (compute, DB, API calls)
+* Identify third-party services used
+* Retrieve deployment-related costs (infrastructure, CI/CD pipeline usage)
+* Calculate revenue share between Libbi and networks/businesses
+*Acceptance Criteria:*
+* Full traceability of cost sources
+* Modular architecture to add new cost dimensions
+* Subtask completion and unit tests per module
+* Cost logs visible for auditing",,,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LPM Sprint 1,,04/Aug/25 11:12 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LPM-64,13510,Costing module >storing the attributes of all the services used till now & there linking in db.,"Design and implement database models to capture metadata and attributes of all services used by Libbi users (e.g., third-party tools, compute usage, APIs). Link them appropriately with associated users, tasks, and transactions.
+*Acceptance Criteria:*
+
+* DB schema created and documented
+* Service metadata captured (type, name, resource usage, pricing reference, etc.)
+* Foreign keys/linking logic implemented
+* Data integrity checks included",,,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LPM Sprint 1,,04/Aug/25 11:12 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LPM-63,13509,Costing module > connectivity with azure key valut via its sdk to securely store keys in there.,"Integrate Azure Key Vault using its official SDK to securely store and retrieve sensitive credentials (API keys, access tokens, secrets) for third-party services and internal tools. Ensure all credentials used in costing logic are securely accessed at runtime.
+*Acceptance Criteria:*
+
+* Azure Key Vault SDK integrated
+* Credentials can be securely stored and retrieved
+* Access control is properly implemented
+* Logs are masked and no secrets are exposed",28800,7200,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,7200,21600,28800,LPM Sprint 1,,04/Aug/25 11:12 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Bug,CORE-792,13508,Chat Management file list,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Business
+[rollsaug1@yopmail.com|mailto:rollsaug1@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Descritpion:* The Excel needs to have a proper icon, and the modal shall have a good UI.",,900,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,900,0,,CORE Sprint 2,,04/Aug/25 11:10 AM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Story,CORE-791,13507,join business  logo error  on network,"Here’s a rephrased version of your steps and issue:
+
+----
+
+*Steps to Reproduce:*
+
+# Log in as a Business user.    Business:
+[rollsaug1@yopmail.com|mailto:rollsaug1@yopmail.com]
+[Libbi@321|mailto:Libbi@321]
+# Send a join request to the Network.
+# Log out and log in again, this time as the Network user.    DEVNM40  Libbi@321
+# Navigate to *Business Membership*.
+# Approve the join request.
+
+*Current Behavior:*
+The *Join Business* logo is not displayed.
+
+!image-20250804-101433.png|width=1706,height=554,alt=""image-20250804-101433.png""!
+
+!image-20250804-100908.png|width=1689,height=572,alt=""image-20250804-100908.png""!",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,04/Aug/25 10:56 AM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Story,LXV-2,13506,Direct Bill Reconciliation Process,"* Reconciliation Issues & Matching Logic
+* Current Matching Mechanism
+* Commission Structure & Matching Rules
+* Reconciliation Pain Points
+* Technical Architecture & Access
+* Documents & Examples Requested
+* API Sandbox & Matching Enhancement
+* General Ledger Date & Posting
+
+
+
+h4. *MOMs + Recording*
+[https://docs.google.com/document/d/1HrPVqzJ_a2iKHgNydMOlnRWsK1BYXjANME3WcAewK6U/edit?tab=t.u6dk3zw6efvi#heading=h.kn9l6jc1i7h1|https://docs.google.com/document/d/1HrPVqzJ_a2iKHgNydMOlnRWsK1BYXjANME3WcAewK6U/edit?tab=t.u6dk3zw6efvi#heading=h.kn9l6jc1i7h1|smart-link] ",57600,,LXV,Libbi x Vertafore,software,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd,,,57600,57600,LXV Sprint 1,,04/Aug/25 9:38 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Epic,LXV-1,13505,Scoping and Requirement Analysis,"h4. This Epic Includes all the documentation of Vertafore Features in the form of MOMs and Recordings via Confluence.
+
+*Confluence Link:*
+
+[https://inchannelai.atlassian.net/wiki/spaces/LIBBi/folder/7864400?atlOrigin=eyJpIjoiNWU4MGMwM2FmYjNlNGY4OTgyMjIyNTViZTVhYWYxN2EiLCJwIjoiYyJ9|https://inchannelai.atlassian.net/wiki/spaces/LIBBi/folder/7864400?atlOrigin=eyJpIjoiNWU4MGMwM2FmYjNlNGY4OTgyMjIyNTViZTVhYWYxN2EiLCJwIjoiYyJ9|smart-link] ",57600,,LXV,Libbi x Vertafore,software,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd,,,57600,,,,04/Aug/25 9:37 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LPM-62,13504,Refund - Admin Approval Flow,"Build the Admin interface and logic to review, approve, or reject refund requests. Admin should be able to:
+
+* View all incoming refund requests
+* Filter by Business, Network, status, date
+* Approve or reject with comments
+* Trigger notifications to involved parties
+*Acceptance Criteria:*
+* Functional admin panel UI
+* Approval/rejection capability
+* Notification logic integrated
+* Audit logs of admin actions maintained",,,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LPM Sprint 1,,04/Aug/25 8:30 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LPM-61,13503,Refund - Backend APIs,"Develop the backend API endpoints to support refund functionality for Consumers, Businesses, and Admins. This includes endpoints to:
+
+* Submit refund requests
+* View refund status
+* Approve/reject requests
+* Notify relevant parties
+Ensure APIs are secured with role-based access and follow REST standards.
+*Acceptance Criteria:*
+* Endpoints developed and tested
+* Role-based validations in place
+* API documentation published
+* Unit and integration tests written",19800,14400,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,14400,5400,19800,LPM Sprint 1,,04/Aug/25 8:29 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LPM-60,13502,Refund - Define Business Flow,"Define the end-to-end refund request flow initiated by the *Consumer*, covering how the request is processed by *Admin* and/or forwarded to the relevant *Network* or *Business*. This includes edge cases (partial refunds, rejected refunds), permissions, and expected turnaround times.
+
+*Acceptance Criteria:*
+
+* Clear flowchart or documentation of refund journey
+* Roles and responsibilities identified
+* Decision points (auto/manual approval, forwarding logic) defined
+* Scenarios: valid refund, invalid claim, time-based constraints",,,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LPM Sprint 1,,04/Aug/25 8:29 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LPM-59,13501,Disputes Listing UI for Admin,"Add disputes view to admin dashboard under the payment module. Requires coordination with admin UI/dashboard planning.
+*Admin Dashboard Design (Pending)*",,,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LPM Sprint 1,,04/Aug/25 8:25 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LPM-58,13500,Implement Disputes Listing in Backend,Create backend structure and endpoints for listing disputes related to transactions. Include availanle data from payroc.,,,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LPM Sprint 1,,04/Aug/25 8:23 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LPM-57,13499,Refund Workflow Approval Logic,Decide whether refund requests require admin approval or should be auto-processed. Implement corresponding logic based on final decision.,3600,3600,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,3600,0,3600,LPM Sprint 1,,04/Aug/25 8:22 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LPM-56,13498,Implement Refund Logic - Backend Support,Develop refund processing logic for completed transactions. Support for both same-day (open batch) and delayed (closed batch) refunds.,7200,6480,LPM,Libbi Payments,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,6480,720,7200,LPM Sprint 1,,04/Aug/25 8:16 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Subtask,CORE-790,13479,add search and reset button with filter in task request issue,"Steps:
+
+* login as admin 
+* go to task request issue
+* view repository
+* !image-20250801-140619.png|width=1677,height=645,alt=""image-20250801-140619.png""!
+
+* ",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,01/Aug/25 3:05 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Subtask,CORE-789,13477,payment validation api failed,"Steps:
+
+* login as network 
+* go to profile management
+* click on the add payment 
+
+Current:
+
+* secure token api failed
+
+
+
+
+
+
+
+
+
+Request URL
+
+[https://apidev.libbygo.com/api/secure-token|https://apidev.libbygo.com/api/secure-token]
+
+Request Method
+
+----
+
+{
+    ""success"": false,
+    ""error"": ""Secure Token Creation Failed. Please check your request parameters.""
+}
+
+
+
+Request URL
+
+[https://apidev.libbygo.com/api/secure-token|https://apidev.libbygo.com/api/secure-token]
+
+Request Method
+
+POST
+
+Status Code    500",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,01/Aug/25 2:10 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Bug,CORE-788,13475,Revenue Share in Suggest a Task,"----
+
+*Description:* Enter revenue share it reflects as $0 in suggest a task does not show revenue",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,01/Aug/25 2:06 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Bug,CORE-787,13474,Price field restriction in suggest a task,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Developer
+[devaug1@yopmail.com|mailto:devaug1@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Description:* The Price field in Suggest a task shall be restricted if possible becasue I was able to enter 1231283192830918309812398219.",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,01/Aug/25 2:03 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Subtask,CORE-786,13473,Data Sources Added from Business Role Not Visible on Network Side,"In multi-user creation, if we *select the Business role* and then *add data sources*, will those data sources also appear on the *Network side* for the same business?
+
+
+
+
+
+Creadentials:
+
+* allsixroles
+* Libbi@321",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,01/Aug/25 2:02 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Bug,CORE-785,13471,The text color is not synced with theme color,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Developer
+[devaug1@yopmail.com|mailto:devaug1@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Description:* The color selecteed is not properly applied on text “Manual Document“ and “Upload Document“ ",,900,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,900,0,,CORE Sprint 2,,01/Aug/25 1:54 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Bug,CORE-784,13470,The UI in Suggest a task is disturbed,"{panel:bgColor=#deebff}
+Testing → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Developer
+[devaug1@yopmail.com|mailto:devaug1@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Description:* The estimated Time and Estimated price font seems to be very small as compared to others",,900,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,900,0,,CORE Sprint 2,,01/Aug/25 1:50 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Bug,CORE-783,13469,Slash Tasks are missing in Developers Workspace,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Developer
+[devaug1@yopmail.com|mailto:devaug1@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Description:* Slash Tasks are missing. It is provided in Business, Network etc.",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,01/Aug/25 1:36 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Subtask,CORE-782,13468,Logo Missing on Network Page but Visible on Consumer Page (Network Business View),"[https://dev.libbygo.com/libbi-business/2f03e2e1-6ec2-11f0-adcc-996f5debba1f?redirectedFromNetwork=true&networkUUID=2f03e2e1-6ec2-11f0-adcc-996f5debba1f|https://dev.libbygo.com/libbi-business/2f03e2e1-6ec2-11f0-adcc-996f5debba1f?redirectedFromNetwork=true&networkUUID=2f03e2e1-6ec2-11f0-adcc-996f5debba1f]
+
+
+
+h3. *Steps to Reproduce:*
+
+# *Login* with multiuser credentials:
+#* *Username:* {{allsixroles}}
+# Navigate to the *Network Business* section.
+# Go to the *Consumer Page* for any business:
+#* ✅ *Logo is displayed correctly.*
+# Now go to the corresponding *Network Page* for the same business.
+
+----
+
+h3.  *Actual Result:*
+
+* *Logo is not displayed* on the *Network Page*.
+* Missing image or broken layout only affects this role-specific view.
+* display in the network page
+
+----
+
+h3. *Expected Result:*
+
+* The business logo should be displayed consistently across *both Consumer and Network pages*.
+
+!image-20250801-124154.png|width=1571,height=724,alt=""image-20250801-124154.png""!",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,01/Aug/25 1:33 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Bug,CORE-781,13466,Rebid Modal shows Fixed Price and Revenue Share,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Developer
+[devaug1@yopmail.com|mailto:devaug1@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Description:* The Add Bid does not have Fixed Price and Revenue but in Rebid it shows Fixed and Revenue.",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,01/Aug/25 1:32 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Subtask,CORE-780,13465,Developer and Consumer Pages Misaligned After Multi-User Creation,"After creating multiple users, the *Developer Page* and *Consumer Page* are not properly aligned. Layout inconsistency or broken UI is observed.
+
+
+
+h3. *Steps to Reproduce:*
+
+# *Login* with multiuser credentials:
+#* *Username:* {{allsixroles}}
+#* *Password:* {{Libbi@321}}
+# Go to the *Multi-User Creation* module.
+# *Select roles*:
+#* *Developer*
+#* *Consumer*
+# Complete the user creation or proceed to role dashboards.
+# Navigate to the *Developer Page* and *Consumer Page*.
+
+----
+
+h3. *Actual Result:*
+
+* UI is *not properly aligned* on either or both pages.
+*  
+
+----
+
+h3. *Expected Result:*
+
+* Both *Developer* and *Consumer* pages should follow consistent layout rules.",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,01/Aug/25 1:28 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Bug,CORE-779,13463,Task Completion Mechanism on Developer side is missing,"{panel:bgColor=#deebff}
+Testing → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Developer
+[devaug1@yopmail.com|mailto:devaug1@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Description:* The Developer has no mechanism of completing or marking the task as done",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,01/Aug/25 1:27 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Bug,CORE-778,13462,Estimated Time displayed in Days in Check Status,"{panel:bgColor=#deebff}
+Testing → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Developer
+[devaug1@yopmail.com|mailto:devaug1@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Description:* The Estimated Time at the time of Add Bidding is asked in Hours but in Check Status it is displayed in days e.g. Enter 1 Hour, displays as 1 Days",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,01/Aug/25 1:22 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Bug,CORE-777,13461,Estimated time is set for Integer values not decimal,"{panel:bgColor=#deebff}
+Testing → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Developer
+[devaug1@yopmail.com|mailto:devaug1@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Description:* User is only able to enter integer value, there might be a scenario where user time line is 1.5 hours or 2.5 hours",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,01/Aug/25 1:16 PM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Subtask,CORE-776,13460,Network Role Loads Incorrect Tabs During Subuser Creation,"steps: 
+
+* login as multiuser || allsixroles   Libbi@321
+* select network role 
+* click on the user management
+* create user 
+
+Current:
+
+* Wrong permissions are displayed
+!image-20250801-121908.png|width=1499,height=760,alt=""image-20250801-121908.png""!",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,01/Aug/25 1:15 PM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Story,LC-123,13458,(FE) Frontend integration fixes,"* Console key errors
+* Websocket reconnecting error
+* Pagination implement with total pages",14400,14400,LC,Libbi Communicator,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,14400,0,14400,LC Sprint 2,,01/Aug/25 12:10 PM,Zaheer Ahmad,712020:c47952e0-4f16-47eb-84da-f62305752d58
+Subtask,LTW-128,13456,Return Final Result,Return the generated MCQs as JSON to the frontend.,,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LTW Sprint 2,,01/Aug/25 11:51 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Subtask,LTW-127,13454,Generate MCQs and text based question using GPT ,"* Use GPT to generate *multiple-choice questions and text based questions* from the combined content.
+* Generate *30%–50% more* questions than {{no_of_questions}}.
+** For example, if {{no_of_questions = 20}}, generate 26–30 questions.
+* Ensure the output matches the frontend's required JSON format.",,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LTW Sprint 2,,01/Aug/25 11:51 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Subtask,LTW-126,13452,Implementation ,"* *Fetch Lecture Data:*
+** Get all {{lecture_ids}} associated with the provided {{course_id}}.
+** Retrieve all video URLs linked to these lectures.
+** For each video, check if transcript is {{NULL}}:
+*** If yes, convert video to audio.
+*** Use *Whisper* to transcribe audio into text.
+* *Extract Text from Additional Document:*
+** If {{additional_document_url}} is provided:
+*** Download the file using an HTTP GET request.
+*** Extract text using a suitable library ({{PyMuPDF}}, {{python-docx}}, etc.).
+* *Combine Content:*
+** Merge text from video transcripts and additional documents (if any).",,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LTW Sprint 2,,01/Aug/25 11:49 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Subtask,LTW-125,13450,Create Backend Endpoint,"* *Purpose:* Generate MCQs for a course exam using lecture videos and optional documents.
+* *Input Parameters:*
+** {{course_id}} (int): Course to generate the exam from.
+** {{additional_document_url}} (Optional[str]): Optional extra document for quiz generation.
+** {{no_of_questions}} (int): Base number of MCQs and text based questions requested.",,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LTW Sprint 2,,01/Aug/25 11:49 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Subtask,LTW-124,13448,Understand Data Structures,"Collaborate with the frontend team to:
+
+* Understand the schema of the {{course}} and {{lecture}} tables, including relationships.
+* Obtain the required JSON format for the exam MCQs and text based questions.",,10800,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,10800,0,,LTW Sprint 2,,01/Aug/25 11:49 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Story,CORE-775,13446,Multi user issues list,,,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,01/Aug/25 11:43 AM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Subtask,LTW-123,13445,Return Final Result,Return the full set of original MCQs along with their rephrased variations in a structured JSON response.,,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LTW Sprint 2,,01/Aug/25 11:37 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Subtask,LTW-122,13443,Generate Variations of MCQs,"Create a separate GPT prompt and function to generate *rephrased versions* of the previously generated MCQs.
+
+* Ensure:
+** Only questions are rephrased.
+** Options and correct answers remain unchanged.
+** Rephrased versions are not identical to the original or previous variations.",,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LTW Sprint 2,,01/Aug/25 11:36 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Subtask,LTW-121,13441,Quiz Generation,"* Combine all extracted text content.
+* Use OpenAI (GPT) to generate the desired number of *multiple-choice questions (MCQs)*.
+** Carefully design the prompt to return quiz questions in the required JSON structure.",,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LTW Sprint 2,,01/Aug/25 11:36 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Subtask,LTW-120,13439,Implementation,"* *If* {{additional_document_url}} *is provided:*
+** Download the file via HTTP GET.
+** Extract text using appropriate libraries (e.g., {{PyMuPDF}}, {{python-docx}}).
+** Skip all other lecture-based extraction steps.
+* *If* {{lecture_ids}} *are provided:*
+** Retrieve associated lecture video URLs and document resources from the database.
+** Convert lecture videos to audio.
+** Transcribe audio to text using *Whisper*.
+** Save this transcript back to db.
+** Extract text from any associated documents (PDF/DOCX).",,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LTW Sprint 2,,01/Aug/25 11:36 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Subtask,LTW-119,13437,Create API Endpoint,"* *Endpoint Purpose:* Generate MCQs based on lecture content and optional documents.
+* *Input Parameters:*
+** {{lecture_ids}} (List[int]) – To allow quiz generation from one or more lectures.
+** {{additional_document_url}} (Optional[str]) – If provided, only this document will be used for quiz generation.
+** {{no_of_questions}} (int) – Number of quiz questions to generate.",,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LTW Sprint 2,,01/Aug/25 11:36 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Subtask,LTW-118,13435,Understand Data Structure,"Coordinate with the frontend team to understand:
+
+* The structure of the {{lecture}} table in the database (including how lecture videos and resources are linked).
+* The expected JSON structure for quizzes.",,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LTW Sprint 2,,01/Aug/25 11:36 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Subtask,LTW-117,13433,Create Backend Endpoint,"* Build an API endpoint that processes CV files (PDF/DOC/DOCX) and returns structured JSON.
+* Accept a file URL (PDF/DOC/DOCX) from the frontend.
+* Download the file using a {{GET}} request.
+* Extract text using a suitable Python library (e.g., {{PyMuPDF}}, {{pdfplumber}}, or {{python-docx}}).
+* Use OpenAI’s API to generate the JSON format:
+** Craft a well-defined prompt.
+** Include the extracted text in the request.
+* Return the resulting JSON to the frontend.",,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,,,01/Aug/25 11:34 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Subtask,LTW-116,13431,Define JSON Structure,Coordinate with the frontend team to obtain the exact JSON format required for CV data.,,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,,,01/Aug/25 11:34 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Story,LTW-115,13429,Convert CV to JSON format,,,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,,,01/Aug/25 11:34 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Story,LTW-114,13427,(AI) Admin > Create Course > Course Exam Creation,,,10800,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,0,,LTW Sprint 2,,01/Aug/25 11:32 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Story,LTW-113,13425,(AI) Admin > Create Course > Lecture Quiz Generation,"*Overview:*
+
+Develop a backend endpoint to automatically generate lecture-based MCQ quizzes from video/audio/doc resources and provide the quiz in a JSON format required by the frontend. Also, generate rephrased variations of each question.",,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,LTW Sprint 2,,01/Aug/25 11:32 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Subtask,CORE-774,13423,card description font is changed as compared to other card tasks like marketplace,"Steps:
+
+* login as developer   betadev  Libbi@321
+* go to plateform management
+* click on the task request
+
+Expected
+
+* need to be same text as marketplace",,900,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,900,0,,CORE Sprint 2,,01/Aug/25 11:06 AM,Abdul Mubeen,62bbe788ec4c0d377f9fb77c
+Bug,CORE-773,13421,Task Suggestion Filters Inconsistent,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Admin
+
+admin
+Libbi@321
+{panel}
+
+----
+
+*Description:* The filters in Task suggestion are inconsistent.
+
+----
+
+*Steps:*
+1. Login Admin
+2. Navigate to Task Suggestions.
+3. A list of tasks is displayed, click on more info.
+4. A list is opened with old filter design.",,,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,CORE Sprint 2,,01/Aug/25 10:27 AM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Epic,LTW-112,13419,Business/Network,,,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,,,01/Aug/25 10:17 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Epic,LTW-111,13418,User Side,,,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,,,01/Aug/25 10:17 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Epic,LTW-110,13417,Admin,,,,LTW,Libbi Task Workforce,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,,,,,,01/Aug/25 10:17 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Story,LTM-177,13412,Press Releases,"*Overview:* AI-powered agent designed to help businesses draft professional, clear, and engaging press releases quickly and efficiently.
+
+*Core Features:*
+
+* Generates press release drafts based on business inputs and event details
+* Supports multiple press release formats (product launch, company news, event announcement, crisis communication, etc.)
+* Includes SEO-optimized headlines, subheadings, and body copy
+* Allows easy editing and refinement of generated content
+* Integrates relevant quotes, statistics, and multimedia references
+* Exports finalized press releases in multiple formats (PDF, Word, plain text)
+
+*Example Prompts:*
+
+* ""Create a press release announcing our new product launch next month.""
+* ""Draft a company update focused on our recent sustainability initiatives.""
+
+*Workflow Diagram:*
+
+!image-20250804-073430.png|width=1278,height=549,alt=""image-20250804-073430.png""!",28800,3900,LTM,Libbi Task Marketplace,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,3900,24900,28800,Sprint 4,,01/Aug/25 8:48 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LTM-176,13411,Automated Social Post Creation and Posting- Reddit,"*Overview:* AI-driven agent that automatically creates and publishes monthly social media content celebrating business performance, achievements, or milestones.
+
+*Core Features:*
+
+* Gathers data from the past month (top sales, client feedback, milestones, team achievements)
+* Auto-generates social media content tailored for platforms like LinkedIn, Instagram, Facebook, and X
+* Supports image, video, and link embedding with appropriate formatting per platform
+* Provides preview and editing options before publishing
+* Includes auto-generated hashtags, calls-to-action, and engagement hooks
+* Allows scheduling for peak performance posting times
+
+*Integrations Needed:*
+
+* Social media APIs (Meta, LinkedIn, X/Twitter, etc.)
+* CRM or sales systems for highlight sourcing
+* Review platforms or feedback collection tools
+* Image/media libraries (Canva, Google Drive, or internal folders)
+
+*Example Prompts:*
+
+* ""Create and schedule a LinkedIn/reddit/facebook/X post about our Q2 sales growth.""
+* ""What should we post on Instagram to celebrate our 100th customer?""
+* ""Show a preview of this month's 'highlight reel' post before publishing.""",28800,,LTM,Libbi Task Marketplace,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,28800,28800,Sprint 4,,01/Aug/25 8:45 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LTM-175,13410,Restaurant Menu - Consumer Side,"*Overview:* Allows restaurants to create, manage, and showcase their menus digitally on the LIBBi platform while enabling consumers to browse menu items, view detailed descriptions, and place orders for dine-in, takeout, or delivery.
+
+*Core Features:*
+
+* Enables digital menu creation with item descriptions, prices, and images
+* Supports categorization by meal type, dietary restrictions, and specials
+* Allows real-time updates to item availability and pricing
+* Integrates with online ordering and POS systems
+* Provides nutritional info, allergens, and ingredient details for menu items
+* Supports promotions, combo meals, and customizable options
+* Offers multilingual menu support for diverse customer bases
+* Provides analytics on popular items, sales trends, and customer preferences
+
+*Integrations Needed:*
+
+* Point of Sale (POS) systems
+* Online ordering platforms
+* Inventory management systems
+* CRM and marketing platforms
+
+*Consumer Prompts:*
+
+* ""Show me today's lunch specials.""
+* ""Do you have vegan or gluten-free options?""
+* ""Add a large pepperoni pizza to my order.""
+* ""What are the ingredients in the seafood pasta?""",28800,,LTM,Libbi Task Marketplace,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,28800,28800,Sprint 4,,01/Aug/25 8:39 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LTM-174,13409,Restaurant Menu - Business Side,"*Overview:* Allows restaurants to create, manage, and showcase their menus digitally on the LIBBi platform while enabling consumers to browse menu items, view detailed descriptions, and place orders for dine-in, takeout, or delivery.
+
+*Core Features:*
+
+* Enables digital menu creation with item descriptions, prices, and images
+* Supports categorization by meal type, dietary restrictions, and specials
+* Allows real-time updates to item availability and pricing
+* Integrates with online ordering and POS systems
+* Provides nutritional info, allergens, and ingredient details for menu items
+* Supports promotions, combo meals, and customizable options
+* Offers multilingual menu support for diverse customer bases
+* Provides analytics on popular items, sales trends, and customer preferences
+
+*Integrations Needed:*
+
+* Point of Sale (POS) systems
+* Online ordering platforms
+* Inventory management systems
+* CRM and marketing platforms
+
+*Business Prompts:*
+
+* ""Update the price of the Caesar salad to $8.99.""
+* ""Add a new dessert item to the menu.""
+* ""Mark the chicken wings as out of stock.""
+* ""Generate a report on the best-selling appetizers this month.""",57600,,LTM,Libbi Task Marketplace,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,57600,57600,Sprint 4,,01/Aug/25 8:39 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LTM-173,13408,Voice bot Interviewer,"h3. Workflow Overview
+
+To ensure everything works smoothly, here's the correct flow you should follow:
+
+# *Create an Agent*
+#* This is the first required step.
+#* You’ll provide a job description or knowledge file that defines the agent’s purpose and behavior.
+# *After Agent Creation*
+#* You can *update the agent* if you want to change its behavior or  job description.
+#* You can also *retrieve/search agents* linked to your account.
+# *Schedule Interviews*
+#* Once the agent is created, you can schedule interviews by providing the *date, time, and phone number*.
+#* _Note: Scheduling is not possible without an agent._
+# *Retrieve Interview Data*
+#* You can *view scheduled interviews* — optionally filtered by date or phone number.
+#* You can also *fetch interview summaries* from recent or past calls.
+
+----
+
+h3. Quick Feature Overview
+
+* *Create an AI agent*: Set the agent’s behavior and upload a job description or knowledge file.
+* *Update an agent*: Modify behavior or update knowledge.
+* *Search for agents*: View your existing agents.
+* *Schedule interviews*: Provide date, time, and phone number.
+* *View scheduled interviews*: See all or filter by criteria.
+* *Get interview summaries*: Retrieve call summaries from interviews.
+
+----
+
+h3. Step-by-Step Interaction Guide
+
+h4. 1. Agent Creation
+
+* I’ll ask how the agent should behave (e.g., friendly, professional).
+* I’ll request a file (e.g., job description) to define the agent’s knowledge.
+* I’ll then create the agent.
+
+h4. 2. Agent Update
+
+* I’ll ask for the updated behavior or new file.
+* I’ll update the existing agent accordingly.
+
+h4. 3. Agent Search
+
+* I’ll display a list of your agents on request.
+
+h4. 4. Schedule Interviews
+
+* Requires an existing agent.
+* I’ll collect the date, time, and phone number. (date format yyyy:mm:dd and time format hh:mm:ss).
+* I’ll then schedule the interview for you.
+* After scheduling, the given number will receive a call from the agent for the interview at the scheduled time.
+
+h4. 5. View Scheduled Interviews
+
+* You can ask to see all interviews or filter by date/number.
+
+h4. 6. Get Interview Summaries
+
+* I can retrieve summaries of your latest interviews.
+* You can also fetch summaries *by specifying a phone number or a date* to narrow down the results.
+
+----
+
+*Let’s get started!*
+You can say something like: {{""I want to create an agent""}} or {{""schedule an interview""}}."",",28800,,LTM,Libbi Task Marketplace,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,28800,28800,Sprint 4,,01/Aug/25 7:47 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LTM-172,13407,Restauraunt Reservation and Menu Agent,"* Takes inbound calls to book dining reservations professionally
+* Provides instant answers about menu, hours, location, and specials
+* Manages table availability and seating capacity in real-time
+* Handles dietary restrictions and celebration requests with care
+* Tracks all reservations and syncs with restaurant schedule automatically
+
+
+
+*Workflow:*
+
+!image-20250805-091633.png|width=721,height=593,alt=""image-20250805-091633.png""!",57600,2400,LTM,Libbi Task Marketplace,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,2400,55200,57600,Sprint 4,,01/Aug/25 7:34 AM,Yumna Ishtiaq,712020:c2bb2a98-acc8-400d-bc4f-eeda97327cfd
+Story,LC-122,13406,(HTML) AI Assistant,,7200,10800,LC,Libbi Communicator,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,10800,0,7200,LC Sprint 2,,01/Aug/25 7:16 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Subtask,CORE-772,13405,Single URL Knowledge base issue,"{panel:bgColor=#deebff}
+Testing Server → Dev
+Browser → Chrome
+{panel}
+
+{panel:bgColor=#eae6ff}
+Business
+[rollsaug1@yopmail.com|mailto:rollsaug1@yopmail.com]
+Libbi@321
+{panel}
+
+----
+
+*Description:* Added a single URL data source and the chat bot does not provide simple query answers “What is Royal London“ or “What is Royal Lond Watches“
+
+*Payload:*
+{
+    ""sessionId"": ""f2d53290-6e9b-11f0-b700-ffffcadfaeda"",
+    ""question"": ""What is Royal London Watches"",
+    ""answer"": ""I don't have information about that topic. I can help you with questions about Bentley Motors."",
+    ""sequence"": 22,
+    ""libbi_parent_id"": 1174,
+    ""libbi_parent_role"": ""Business"",
+    ""tabId"": ""chat-0bdecd96-cfea-4ecf-8233-41cade16e767""
+}",,900,CORE,Core Platform,software,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab,,900,0,,CORE Sprint 2,,01/Aug/25 7:06 AM,Sahibzada Abdullah,712020:d420a3d2-415a-4ef0-b6d8-eee456edea00
+Story,LC-121,13403,(FE) Implementation of Firebase,,,,LC,Libbi Communicator,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,,,LC Sprint 2,,01/Aug/25 6:55 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Story,LC-120,13402,(BE) Implementation of Firebase,,,,LC,Libbi Communicator,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,,,LC Sprint 2,,01/Aug/25 6:54 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Story,LC-119,13401,(FE) Inbox Attachments | Sending and Receiving,,,,LC,Libbi Communicator,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,,,LC Sprint 2,,01/Aug/25 6:50 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Story,LC-118,13400,(BE) Inbox Attachments | Sending and Receiving,,,,LC,Libbi Communicator,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,,,LC Sprint 2,,01/Aug/25 6:49 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab
+Story,LC-117,13399,(BE) AI Functions,"*Intent Classification*
+
+* Complaint vs. compliment vs. neutral feedback — Part of current Release
+
+*Relationship Insights*
+
+* New vs. returning contact identification— Part of current Release
+
+*Behavioral Patterns*
+
+* Communication preference detection (formal vs. casual, — Part of current Release
+* Communication preference detection (brief vs. detailed) — Part of current Release",,,LC,Libbi Communicator,software,Muhammad Shaoor Siddique,712020:3ceec791-cc51-4717-b77c-bee55efc9552,,,,,LC Sprint 2,,01/Aug/25 6:40 AM,Malik Abdullah,712020:f85b76eb-0136-4d80-8472-695d343ee2ab

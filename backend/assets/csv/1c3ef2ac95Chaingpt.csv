@@ -1,0 +1,133 @@
+﻿Issue Type,Issue key,Issue id,Reporter,Reporter Id,Status,Created,Updated,Due date,Sprint,Sprint,Sprint,Σ Time Spent,Original estimate,Remaining Estimate,Description,Custom field (Actual end),Custom field (Actual start),Custom field (Atlassian project),Creator,Creator Id,Custom field (Project start),Σ Original Estimate,Σ Remaining Estimate
+Task,OPS-232,34721,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,Done,16/Aug/25 3:02 PM,16/Aug/25 3:02 PM,,,,,,,,,,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,MIN-685,34648,Kainaat,61ef92eb632452006b5c6245,In Progress,15/Aug/25 9:51 AM,15/Aug/25 9:56 AM,,DOT Fun release 2,DOT Fun Post Release,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-684,34647,Kainaat,61ef92eb632452006b5c6245,In Progress,15/Aug/25 9:50 AM,15/Aug/25 9:56 AM,,DOT Fun release 2,DOT Fun Post Release,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-683,34646,Kainaat,61ef92eb632452006b5c6245,In Progress,15/Aug/25 9:50 AM,15/Aug/25 9:56 AM,,DOT Fun release 2,DOT Fun Post Release,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,OPS-231,34539,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,To Do,12/Aug/25 3:27 PM,12/Aug/25 3:27 PM,,,,,,,,,,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,OPS-230,34538,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,To Do,12/Aug/25 3:27 PM,12/Aug/25 3:27 PM,,,,,,,,,,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,OPS-229,34537,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,Done,12/Aug/25 3:26 PM,16/Aug/25 3:03 PM,,,,,,,,,,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,OPS-228,34536,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,Done,12/Aug/25 3:26 PM,12/Aug/25 3:26 PM,,,,,,,,,,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,OPS-227,34535,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,Done,12/Aug/25 3:25 PM,12/Aug/25 3:25 PM,,,,,,,,,,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,OPS-226,34534,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,Done,12/Aug/25 3:24 PM,12/Aug/25 3:24 PM,,,,,,,,,,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,OPS-225,34529,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,Done,12/Aug/25 10:35 AM,12/Aug/25 10:36 AM,,,,,,,,,,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,MIN-682,34497,Kainaat,61ef92eb632452006b5c6245,Production,12/Aug/25 8:39 AM,15/Aug/25 9:55 AM,,DOT Fun release 2,,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-681,34496,Kainaat,61ef92eb632452006b5c6245,Production,12/Aug/25 8:38 AM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,"!image-20250812-063830.png|width=1770,height=1015,alt=""image-20250812-063830.png""!",,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,OPS-224,34458,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,Done,11/Aug/25 5:02 PM,11/Aug/25 5:03 PM,,,,,,,,"CICD for:
+
+# NFT Cron Fetching NFT contract from transaction Hash
+
+# NFT Cron Fetching NFT Contracts from factory contracts
+",,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,OPS-223,34457,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,Done,11/Aug/25 5:00 PM,11/Aug/25 5:02 PM,,,,,,,,"Deploy two NFT Cron Jobs on Dev Environment using AWS EventBridge + ECS Tasks
+
+1. NFT Cron Fetching NFT contract from transaction Hash
+
+# NFT Cron Fetching NFT Contracts from factory contracts
+
+",,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,MIN-680,34446,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,11/Aug/25 11:16 AM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,"!image-20250811-091638.png|width=1671,height=791,alt=""image-20250811-091638.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,OPS-222,34445,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,Done,11/Aug/25 10:45 AM,11/Aug/25 3:44 PM,,,,,,,,,,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,MIN-679,34434,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,11/Aug/25 9:09 AM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,2400,,,"!image-20250811-071002.png|width=1459,height=671,alt=""image-20250811-071002.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-678,34431,Kainaat,61ef92eb632452006b5c6245,Production,11/Aug/25 8:24 AM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-677,34393,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,10/Aug/25 5:04 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,1800,,,"*Description:*
+The image does not upload successfully if it's selected from local storage for the first time within the modal. The API call fails.
+
+When I try uploading the image again (without closing the modal), it doesn't fetch the image from local storage. However, if I close the modal and reopen it, the image is then fetched and uploaded successfully.",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-676,34392,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,10/Aug/25 4:08 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,1800,,,"!image-20250810-141010.png|width=943,height=590,alt=""image-20250810-141010.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-675,34391,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,10/Aug/25 3:25 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,1800,,,"!image-20250810-132551.png|width=1040,height=441,alt=""image-20250810-132551.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-674,34366,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,09/Aug/25 3:50 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,"!image-20250809-135047.png|width=1503,height=796,alt=""image-20250809-135047.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-673,34365,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,09/Aug/25 3:37 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,"!image-20250809-133744.png|width=1589,height=767,alt=""image-20250809-133744.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-672,34364,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,09/Aug/25 2:35 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,1800,,,"!image-20250809-123541.png|width=788,height=550,alt=""image-20250809-123541.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-671,34363,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,09/Aug/25 1:52 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,1800,,,"!image-20250809-115254.png|width=899,height=568,alt=""image-20250809-115254.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-670,34362,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,09/Aug/25 1:45 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,"!image-20250809-114521.png|width=1684,height=663,alt=""image-20250809-114521.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-669,34361,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,09/Aug/25 1:24 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,"The issue is uploading the .PNG image with 4mb size in hybrid agent creation.
+Note: AGent created without image
+
+
+!image-20250809-113921.png|width=1237,height=742,alt=""image-20250809-113921.png""!
+
+Bad gateway - 502
+
+!image-20250809-112514.png|width=1236,height=744,alt=""image-20250809-112514.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-668,34360,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,09/Aug/25 12:38 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,1800,,,"!image-20250809-103914.png|width=700,height=541,alt=""image-20250809-103914.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-667,34359,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,09/Aug/25 11:09 AM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,2700,,,"!image-20250809-090912.png|width=1331,height=661,alt=""image-20250809-090912.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-666,34358,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,09/Aug/25 10:10 AM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,"!image-20250809-081022.png|width=1075,height=780,alt=""image-20250809-081022.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,OPS-221,34335,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,Done,08/Aug/25 4:43 PM,08/Aug/25 4:43 PM,,,,,,,,,,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,OPS-220,34334,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,Done,08/Aug/25 4:42 PM,08/Aug/25 4:42 PM,,,,,,,,,,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,MIN-665,34333,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,08/Aug/25 4:02 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,1800,,,"!image-20250808-140249.png|width=1133,height=624,alt=""image-20250808-140249.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-664,34332,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,08/Aug/25 4:00 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,"!image-20250808-140103.png|width=1417,height=802,alt=""image-20250808-140103.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-663,34331,Kainaat,61ef92eb632452006b5c6245,Production,08/Aug/25 2:17 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-662,34330,Kainaat,61ef92eb632452006b5c6245,Production,08/Aug/25 2:11 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-661,34329,Kainaat,61ef92eb632452006b5c6245,Production,08/Aug/25 2:10 PM,12/Aug/25 8:35 AM,,DOT Fun release 2,,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-660,34215,Kainaat,61ef92eb632452006b5c6245,Production,07/Aug/25 8:47 AM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-659,34142,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,06/Aug/25 4:12 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,"!image-20250806-141244.png|width=1455,height=659,alt=""image-20250806-141244.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-658,34130,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,06/Aug/25 1:18 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,1800,,,"!image-20250806-111831.png|width=1006,height=575,alt=""image-20250806-111831.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-657,34110,Kainaat,61ef92eb632452006b5c6245,Production,06/Aug/25 9:19 AM,07/Aug/25 8:13 AM,,DOT Fun release 2,,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-656,34109,Kainaat,61ef92eb632452006b5c6245,Production,06/Aug/25 9:17 AM,07/Aug/25 8:13 AM,,DOT Fun release 2,,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-654,34105,Kainaat,61ef92eb632452006b5c6245,Production,06/Aug/25 9:08 AM,08/Aug/25 2:10 PM,,DOT Fun release 2,,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-653,34104,Kainaat,61ef92eb632452006b5c6245,Production,06/Aug/25 9:07 AM,07/Aug/25 8:13 AM,,DOT Fun release 2,,,1800,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-652,34103,Kainaat,61ef92eb632452006b5c6245,Production,06/Aug/25 9:05 AM,07/Aug/25 8:12 AM,,DOT Fun release 2,,,1800,,,"!image-20250806-070603.png|width=1405,height=845,alt=""image-20250806-070603.png""!",,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-651,34102,Kainaat,61ef92eb632452006b5c6245,Production,06/Aug/25 9:04 AM,07/Aug/25 8:12 AM,,DOT Fun release 2,,,1800,,,Update Media Kit button with URL [[https://docs.chaingpt.org/our-ecosystem/cgpt.fun/media-kit|https://docs.chaingpt.org/our-ecosystem/cgpt.fun/media-kit]],,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-650,34101,Kainaat,61ef92eb632452006b5c6245,Production,06/Aug/25 9:03 AM,07/Aug/25 8:12 AM,,DOT Fun release 2,,,3000,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-649,34098,Kainaat,61ef92eb632452006b5c6245,Production,06/Aug/25 8:59 AM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,[https://docs.google.com/document/d/15jyZ1gpdRfV2VbMNA8RQa8h15kSq-ZYF2uGKHqhMFPQ/edit?tab=t.0#heading=h.92ty4hx0a206|https://docs.google.com/document/d/15jyZ1gpdRfV2VbMNA8RQa8h15kSq-ZYF2uGKHqhMFPQ/edit?tab=t.0#heading=h.92ty4hx0a206|smart-link] ,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-647,34092,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,05/Aug/25 6:49 PM,07/Aug/25 8:13 AM,,DOT Fun release 2,,,1800,,,"!image-20250805-164930.png|width=1624,height=913,alt=""image-20250805-164930.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,OPS-219,34090,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,Done,05/Aug/25 4:10 PM,05/Aug/25 7:03 PM,,,,,,,,,,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,MIN-646,34089,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,05/Aug/25 3:56 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,,,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-645,34088,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,05/Aug/25 2:12 PM,07/Aug/25 8:35 AM,,DOT Fun release 2,,,2400,,,"!image-20250805-121305.png|width=1170,height=2532,alt=""image-20250805-121305.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-644,34083,Kainaat,61ef92eb632452006b5c6245,Production,05/Aug/25 12:08 PM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-643,34082,Kainaat,61ef92eb632452006b5c6245,Production,05/Aug/25 11:56 AM,06/Aug/25 8:38 AM,,DOT Fun release 2,,,,,,"Right now, the platform shows the same message for both VPN users and geo-blocked countries: 
+“Your country has been blocked from using this platform due to legal regulations.”
+
+ 
+
+I think we should separate the messages to be more accurate and user-friendly.
+
+ 
+
+VPN Block:
+""VPNs and proxies are not allowed. Please disable them to access CGPT.fun.""
+
+ 
+
+Geo Block (Country Restriction):
+""We don’t currently serve users in your region ({COUNTRY_NAME}).""",,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-642,34081,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,To Do,05/Aug/25 11:54 AM,15/Aug/25 9:56 AM,,DOT Fun release 2,DOT Fun Post Release,,,,,"if we bind just twitter account in agent then bot does not tweet. Once we bind discord or telegram then bot posting tweets automatically. 
+
+what should we do in this case? please need to discussion on it.",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,OPS-218,34078,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,To Do,05/Aug/25 10:52 AM,08/Aug/25 4:43 PM,,,,,,,,,,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,OPS-217,34077,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,Done,05/Aug/25 10:51 AM,05/Aug/25 10:51 AM,,,,,,,,,,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,OPS-216,34076,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,Won't Do,05/Aug/25 10:50 AM,12/Aug/25 3:28 PM,,,,,,,,,,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,OPS-215,34075,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,Done,05/Aug/25 10:43 AM,11/Aug/25 10:44 AM,,,,,,,,"AWS Root account has a machine named solidity-data-models. Move that important data to S3 Bucket.
+
+Data is of size around 1.7TB and attatched EBS GP2 volume is 2TB,  monthly cost: $240 ($0.12 per GB)
+
+Move to S3 Standard Infrequent Access Cost: $21.25 per month for 1.7TB (0.0125 per GB)
+
+Savings: Around $218.75",,,,Iftikhar Mehdi,712020:3152d1e6-a524-4f7d-ad34-0c2f62262d0d,,,
+Task,MIN-641,34061,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,05/Aug/25 8:19 AM,06/Aug/25 9:20 AM,,DOT Fun release 2,,,,,,,,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-640,34050,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,04/Aug/25 5:22 PM,06/Aug/25 9:20 AM,,DOT Fun release 2,,,7200,,,,,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-639,34049,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,04/Aug/25 5:02 PM,06/Aug/25 8:49 AM,,DOT Fun release 2,,,2400,,,"!image-20250804-150305.png|width=1356,height=799,alt=""image-20250804-150305.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-638,34037,Kainaat,61ef92eb632452006b5c6245,To Do,04/Aug/25 9:37 AM,15/Aug/25 9:56 AM,,DOT Fun release 2,DOT Fun Post Release,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-637,34036,Kainaat,61ef92eb632452006b5c6245,Production,04/Aug/25 9:37 AM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-636,34035,Kainaat,61ef92eb632452006b5c6245,Production,04/Aug/25 9:36 AM,06/Aug/25 9:20 AM,,DOT Fun release 2,,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-635,34034,Kainaat,61ef92eb632452006b5c6245,Production,04/Aug/25 9:35 AM,06/Aug/25 8:49 AM,,DOT Fun release 2,,,5400,,,When bonding curve graduates the Activity / Trades history disappears,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-634,34027,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,01/Aug/25 6:32 PM,06/Aug/25 9:20 AM,,DOT Fun release 2,,,,,,,,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-633,34026,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,01/Aug/25 6:31 PM,06/Aug/25 9:20 AM,,DOT Fun release 2,,,1800,,,"!image-20250801-163133.png|width=743,height=353,alt=""image-20250801-163133.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-632,34022,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,01/Aug/25 12:12 PM,06/Aug/25 9:20 AM,,DOT Fun release 2,,,1800,,,,,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-631,34016,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,Production,01/Aug/25 9:00 AM,06/Aug/25 9:20 AM,,DOT Fun release 2,,,1800,,,"!image-20250801-070134.png|width=1252,height=804,alt=""image-20250801-070134.png""!",,,,Arif Baloch,712020:502c1fa2-cb7d-4edb-9ed1-333a0320fd9f,,,
+Task,MIN-630,34014,Kainaat,61ef92eb632452006b5c6245,Production,01/Aug/25 8:45 AM,06/Aug/25 9:20 AM,,DOT Fun release 2,,,7200,,,Some Meta Tags are missing and created more Meta Tags for the new pages.,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-629,34013,Kainaat,61ef92eb632452006b5c6245,Production,01/Aug/25 8:44 AM,06/Aug/25 9:20 AM,,DOT Fun release 2,,,1800,,,Spelling error: 1. ’Please accept the permision for wallet connection’ 2. ‘Please sign on your wallet to confirm. If metamask do not pop up try restarting metamask’,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-628,34012,Kainaat,61ef92eb632452006b5c6245,Production,01/Aug/25 8:43 AM,06/Aug/25 9:20 AM,,DOT Fun release 2,,,7200,,," UI doesn’t clarify how the ""Max 10% of Total Supply"" in USDT terms corresponds to the selected raise ($5K, $10K, $20K).
+
+see figma for updated UI
+
+[https://www.figma.com/design/BWLU8FexCTG9P6C5vwU7di/CGPT-DotFun?node-id=6050-140430&m=dev|https://www.figma.com/design/BWLU8FexCTG9P6C5vwU7di/CGPT-DotFun?node-id=6050-140430&m=dev|smart-link] ",,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-627,34011,Kainaat,61ef92eb632452006b5c6245,Production,01/Aug/25 8:42 AM,15/Aug/25 9:47 AM,,DOT Fun release 2,,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-625,34009,Kainaat,61ef92eb632452006b5c6245,Production,01/Aug/25 8:41 AM,06/Aug/25 9:20 AM,,DOT Fun release 2,,,9000,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-624,34007,Kainaat,61ef92eb632452006b5c6245,Production,01/Aug/25 8:34 AM,06/Aug/25 9:20 AM,,DOT Fun release,DOT Fun release 2,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-623,34006,Kainaat,61ef92eb632452006b5c6245,Production,01/Aug/25 8:33 AM,06/Aug/25 9:20 AM,,DOT Fun release,DOT Fun release 2,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-621,34004,Kainaat,61ef92eb632452006b5c6245,In Progress,01/Aug/25 8:20 AM,15/Aug/25 9:56 AM,,DOT Fun release,DOT Fun release 2,DOT Fun Post Release,10800,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-618,34001,Kainaat,61ef92eb632452006b5c6245,Production,01/Aug/25 8:19 AM,05/Aug/25 12:55 PM,,DOT Fun release,DOT Fun release 2,,,,,"!image-20250801-062048.png|width=626,height=672,alt=""image-20250801-062048.png""!",,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-617,34000,Kainaat,61ef92eb632452006b5c6245,Production,01/Aug/25 8:18 AM,06/Aug/25 9:20 AM,,DOT Fun release,DOT Fun release 2,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-616,33999,Kainaat,61ef92eb632452006b5c6245,Production,01/Aug/25 8:18 AM,06/Aug/25 9:20 AM,,DOT Fun release,DOT Fun release 2,,,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,
+Task,MIN-614,33997,Kainaat,61ef92eb632452006b5c6245,Production,01/Aug/25 8:17 AM,06/Aug/25 9:20 AM,,DOT Fun release,DOT Fun release 2,,10800,,,,,,,Kainaat,61ef92eb632452006b5c6245,,,

@@ -1,0 +1,489 @@
+﻿Issue Type,Issue key,Issue id,Summary,Assignee,Assignee Id,Reporter,Reporter Id,Priority,Status,Resolution,Created,Updated,Due date,Description,Original estimate,Sprint,Sprint,Custom field (Start date),Time Spent,Σ Original Estimate,Σ Remaining Estimate
+Task,ES-2482,67129,utility bill filters is not working,Sumbal Latif,624e7595258562006fa840d2,Abdul Mubeen,62bbe788ec4c0d377f9fb77c,Highest,To Do,,08/Aug/25 12:08 PM,08/Aug/25 12:08 PM,,"!image-20250808-070729.png|width=2041,height=844,alt=""image-20250808-070729.png""!",,Aug Sprint 2025,,,,,
+Task,TE-1500,67117,create test cases,Waleed Zafar,712020:936b7f26-f5be-492d-a818-4cddfc42e002,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,08/Aug/25 11:33 AM,08/Aug/25 11:33 AM,,,,July 2025,,,,,
+Bug,TE-1499,67111,messages not shown on mobile from TE to TR,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,In Progress,,08/Aug/25 11:26 AM,08/Aug/25 11:26 AM,,,,July 2025,,,,,
+Task,TE-1498,67089,Dashboard,Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,08/Aug/25 11:14 AM,08/Aug/25 11:14 AM,,,,July 2025,,,,,
+Task,TE-1497,67086,signin with google / linkedin,Junaid Hayat,61d2a6f17c6f980070339fc9,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,08/Aug/25 10:52 AM,08/Aug/25 10:52 AM,,,,July 2025,,,,,
+Task,TE-1496,67085,google integration from backend,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,08/Aug/25 10:52 AM,08/Aug/25 10:52 AM,,,,July 2025,,,,,
+Task,TE-1495,67084,linkedin integration from backend,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,08/Aug/25 10:51 AM,08/Aug/25 10:51 AM,,,,July 2025,,,,,
+Task,ES-2481,67083,seperate chalan for car parking and servant quarter with rent generation,Sumbal Latif,624e7595258562006fa840d2,Abdul Mubeen,62bbe788ec4c0d377f9fb77c,Medium,Review,,08/Aug/25 10:36 AM,08/Aug/25 4:12 PM,,,1800,Aug Sprint 2025,,,1800,1800,0
+Task,ES-2480,67082,add in rent collection payment type,Sumbal Latif,624e7595258562006fa840d2,Abdul Mubeen,62bbe788ec4c0d377f9fb77c,Medium,In Progress,,08/Aug/25 10:36 AM,08/Aug/25 4:10 PM,,,,Aug Sprint 2025,,,,,
+Task,ES-2479,67081,add in rent collection payment type,Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,08/Aug/25 10:24 AM,08/Aug/25 10:25 AM,,,,Aug Sprint 2025,,,,,
+Task,ES-2478,67080,Display collection of car charges in defaulter list / building fee,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,Review,,08/Aug/25 10:23 AM,08/Aug/25 4:11 PM,,,2400,Aug Sprint 2025,,,2400,2400,0
+Task,ES-2477,67079,seperate chalan for car parking and servant quarter with rent generation,Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,08/Aug/25 10:22 AM,08/Aug/25 10:25 AM,,,,Aug Sprint 2025,,,,,
+Task,ES-2476,67078,add check box for allotment for car and service charges,Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,08/Aug/25 10:20 AM,08/Aug/25 10:25 AM,,also display in allotments,,Aug Sprint 2025,,,,,
+Task,ES-2475,67077,addd field car charges and servant quarter in rent rule,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,Review,,08/Aug/25 10:18 AM,08/Aug/25 4:11 PM,,,1800,Aug Sprint 2025,,,1800,1800,0
+Task,ES-2474,67076,"when adding rent rule, it will ask for parking and servent quarter charges",Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,08/Aug/25 10:16 AM,08/Aug/25 10:25 AM,,,,Aug Sprint 2025,,,,,
+Sub-task,TEAM-757,67038,Frontend: Ability to create branches,,,Usama Ali,5ec7a75ede8fe30c44bc6d50,Medium,To Do,,07/Aug/25 11:32 PM,07/Aug/25 11:32 PM,,,,Phase 2 Sprint 3,,,,,
+Task,TE-1494,67036,create screenshot,Waleed Zafar,712020:936b7f26-f5be-492d-a818-4cddfc42e002,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,07/Aug/25 6:48 PM,07/Aug/25 6:48 PM,,,,July 2025,,,,,
+Task,TE-1493,67035,create logo,Waleed Zafar,712020:936b7f26-f5be-492d-a818-4cddfc42e002,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,07/Aug/25 6:48 PM,07/Aug/25 6:48 PM,,,,July 2025,,,,,
+Bug,TMS-909,67034,Unable to Add New Document in Trucking Company Account,Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,In Progress,,07/Aug/25 4:25 PM,08/Aug/25 11:31 AM,,"h2. Description
+
+When logged in with a Trucking Company account, the functionality to add a new document is not working. Upon attempting to add a document from the Documentation tab, no action occurs or the system fails to respond, preventing successful document upload or creation. This issue affects the document management process for trucking companies
+
+h3. *Steps to Reproduce:*
+
+# Log in to the system using a *Trucking Company* user account.
+# Navigate to the *Documentation* tab from the sidebar or dashboard.
+# Click on the *“Add Document”* or *“+”* button to upload a new document.
+# Documentation Fields are not shown
+
+!image-20250807-113322.png|width=1365,height=602,alt=""image-20250807-113322.png""!",,TMS Admin stabilization 13,,,,,
+Bug,TMS-908,67033,"Spelling Mistake in ""Documentation"" Tab for Trucking Company Login",Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,In Progress,,07/Aug/25 4:16 PM,08/Aug/25 10:42 AM,,"h2. Description
+
+When logged in as a Trucking Company user, there is a spelling error in the label of the *Documentation* tab. The word is incorrectly spelled (e.g., ""Docuemnt""), which may cause confusion or appear unprofessional to end users. This needs to be corrected to maintain consistency and clarity in the UI.
+
+----
+
+h3. *Steps to Reproduce:*
+
+# Log in to the system using a *Trucking Company* account.
+# Navigate to the *main menu* or sidebar.
+# Click or look for the *Documentation* tab.
+# Notice that the word is misspelled (e.g., shown as “Docuemnt”).
+
+!image-20250807-112005.png|width=1364,height=597,alt=""image-20250807-112005.png""!",,TMS Admin stabilization 13,,,,,
+Sub-task,TEAM-756,67032,Update client from meet listing didn't work ,Muhammad Haris,63aac380b790087ed7105980,Asma Anum,62417e631da0e1007137f192,Medium,To Do,,07/Aug/25 3:55 PM,08/Aug/25 12:07 AM,,"!image-20250807-105535.png|width=1501,height=776,alt=""image-20250807-105535.png""!
+
+*Steps to Reproduce:*
+
+Meet
+
+click on client
+
+popup appear
+
+unable to update ->shows error on update ",,Phase 2 Sprint 1,,,,,
+Bug,TMS-907,67030,Document Download Error in System Admin Validation Tab,Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,To Do,,07/Aug/25 3:01 PM,07/Aug/25 4:34 PM,,"h2. Description
+
+In the System Admin panel, under the Document Validation tab, attempting to download a document results in an error message stating that the document cannot be downloaded. This prevents the admin from reviewing or validating the document effectively.
+
+!image-20250807-110629.png|width=1363,height=630,alt=""image-20250807-110629.png""!",,TMS Admin stabilization 13,,,,,
+Sub-task,TEAM-755,67029,ISA stats only load data for the first two selected organizations; remaining selections return Error,Aziz Ur Rehman,712020:9e8dcb4e-028b-4a5f-847e-e358570914ee,Asma Anum,62417e631da0e1007137f192,Medium,Review,,07/Aug/25 2:55 PM,08/Aug/25 12:04 AM,,"!image-20250807-095626.png|width=1744,height=985,alt=""image-20250807-095626.png""!
+
+When  organizations are selected from the dropdown in the ISA Stats module, data is displayed correctly for only the first two. For any additional organizations selected beyond the first two, the system returns a error.",,Phase 2 Sprint 1,,,,,
+Task,TMS-906,67027,Show Truck Count per Company in Assignment Tab,Sehrish munir,61668b82289a54006a8eb3c5,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,To Do,,07/Aug/25 2:10 PM,07/Aug/25 4:34 PM,,"h2. Description
+
+In the Farm User's Trucking Request tab, when clicking on ""Assignment,"" display the number of trucks assigned by each company. The truck count should reflect the actual number assigned by each company.
+
+!Screenshot_1754551095-20250807-091122.png|width=1080,height=2340,alt=""Screenshot_1754551095-20250807-091122.png""!",1800,TMS Admin stabilization 13,,,,1800,1800
+Task,ES-2473,67019,"send sms when user  book a reservation , approve / reject reservation and vecate reservation",Sumbal Latif,624e7595258562006fa840d2,Abdul Mubeen,62bbe788ec4c0d377f9fb77c,Medium,To Do,,07/Aug/25 12:16 PM,07/Aug/25 12:16 PM,,,,Aug Sprint 2025,,,,,
+Task,ES-2472,67018,add servant and parking on front end at time of allotment,Tehreem Fatima,62e3c7053780798663d110dc,Abdul Mubeen,62bbe788ec4c0d377f9fb77c,Medium,In Progress,,07/Aug/25 12:12 PM,08/Aug/25 11:18 AM,,,,Aug Sprint 2025,,,,,
+Task,ES-2471,67017,"need to add 2 new fields in room servant quarter, and parking",Sumbal Latif,624e7595258562006fa840d2,Abdul Mubeen,62bbe788ec4c0d377f9fb77c,Medium,Review,,07/Aug/25 12:12 PM,08/Aug/25 4:10 PM,,,1800,Aug Sprint 2025,,,1800,1800,0
+Task,ES-2470,67016,add adhoc : master have access to disable gwl to normal gwl or normal gwl to disable gwl,Tehreem Fatima,62e3c7053780798663d110dc,Abdul Mubeen,62bbe788ec4c0d377f9fb77c,Medium,To Do,,07/Aug/25 12:11 PM,07/Aug/25 12:11 PM,,,,Aug Sprint 2025,,,,,
+Bug,TMS-905,67015,Duplicate Farm Error After Deletion,Azhar Abbass,712020:8519c3ce-2022-4a1d-bcf5-cb56ddff46bb,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,To Do,,07/Aug/25 12:05 PM,07/Aug/25 12:13 PM,,"h2. Description
+
+In the System Admin panel, when a farm is deleted and a new farm is added using the same name and email, the system returns an error and prevents the new farm from being created. This suggests that the deleted farm’s data may still be retained in the backend, causing a conflict during re-creation.
+
+h3. *Steps to Reproduce:*
+
+# Log in to the *System Admin* dashboard.
+# Navigate to the *Farm* or *Add New Farm* .
+# Add a new farm with a unique *name* and *email*.
+# Delete the newly created farm.
+# Try to add a new farm using the *same name and email* as the one you deleted.
+# Notice that the system throws an *error message* and does *not allow* the farm to be added.
+
+
+
+[https://www.loom.com/share/23f5bb8fc2794315b05d674a7a25a738?sid=7e41bb11-18f5-41ab-bd3e-5a7089b78978|https://www.loom.com/share/23f5bb8fc2794315b05d674a7a25a738?sid=7e41bb11-18f5-41ab-bd3e-5a7089b78978|smart-embed]",,,,,,,
+Task,ES-2469,67004,"change view allotment text currently it's shown ""view rent""",Tehreem Fatima,62e3c7053780798663d110dc,Abdul Mubeen,62bbe788ec4c0d377f9fb77c,Medium,In Progress,,07/Aug/25 11:01 AM,08/Aug/25 9:31 AM,,"!Screenshot (55).png|width=1920,height=1080,alt=""Screenshot (55).png""!",60,Aug Sprint 2025,,,60,60,0
+Task,ES-2468,66944,display month with year in listing of rent / allotment,Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,Done,Done,06/Aug/25 5:02 PM,07/Aug/25 2:06 PM,,,300,Aug Sprint 2025,,,300,300,0
+Task,ES-2467,66943,display arrear in rent chalan with months pending,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 5:01 PM,06/Aug/25 5:10 PM,,,,Aug Sprint 2025,,,,,
+Task,ES-2466,66942,display yea with month in rent / SC chalan,Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,Done,Done,06/Aug/25 5:01 PM,07/Aug/25 2:06 PM,,,600,Aug Sprint 2025,,,600,600,0
+Task,ES-2465,66941,arear for monthly chalan,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 4:57 PM,06/Aug/25 5:10 PM,,,,Aug Sprint 2025,,,,,
+Task,ES-2464,66940,check in time is less than checkout time,Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,Done,Done,06/Aug/25 4:50 PM,07/Aug/25 12:22 PM,,,1200,Aug Sprint 2025,,,1200,1200,0
+Task,ES-2463,66939,API for room allocation,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,Review,,06/Aug/25 4:49 PM,08/Aug/25 10:13 AM,,"date, building
+
+list of rooms with status of availability ",7200,Aug Sprint 2025,,,7200,7200,0
+Bug,TMS-904,66938,Dashboard Tab Misalignment issue on zooming in the screen,Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,In Progress,,06/Aug/25 4:40 PM,08/Aug/25 10:42 AM,,"h2. Description
+
+When zooming in on the screen, there is a misalignment issue in the sidebar. The Dashboard tab does not align properly with the other tabs, causing inconsistency in the layout.
+
+!image-20250806-114306.png|width=1365,height=598,alt=""image-20250806-114306.png""!",2400,TMS Admin stabilization 13,,,,2400,2400
+Task,ES-2462,66933,Room allocation box,Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,Review,,06/Aug/25 4:29 PM,08/Aug/25 4:12 PM,,,10800,Aug Sprint 2025,,,3600,10800,7200
+Task,ES-2461,66931,add allotment check on accomodation of rent module,Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 4:24 PM,06/Aug/25 5:10 PM,,,,Aug Sprint 2025,,,,,
+Task,ES-2460,66929,- remove check out on app /web,Junaid Hayat,61d2a6f17c6f980070339fc9,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 4:23 PM,06/Aug/25 5:10 PM,,,,Aug Sprint 2025,,,,,
+Task,ES-2459,66927,Rent: HTR report,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,Done,Done,06/Aug/25 4:17 PM,08/Aug/25 10:38 AM,,add filter in all0otment for blovk floor room as per building,,Aug Sprint 2025,,,,,
+Task,ES-2458,66924,Rent: HTR report,Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,Done,Done,06/Aug/25 4:11 PM,07/Aug/25 2:06 PM,,add filter in all0otment for blovk floor room as per building,3600,Aug Sprint 2025,,,3600,3600,0
+Task,ES-2457,66923,"when you book reservation, it should take data from profile",Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,Done,Done,06/Aug/25 4:10 PM,08/Aug/25 10:38 AM,,,,Aug Sprint 2025,,,,,
+Task,ES-2456,66922,drag and drop API/sequence,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 4:06 PM,06/Aug/25 5:10 PM,,"when you click contact us in CMS
+
+get contact us API
+
+update sequence API",,Aug Sprint 2025,,,,,
+Task,ES-2455,66920,Drag and drop sequence of list in contact us,Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 4:05 PM,06/Aug/25 5:10 PM,,"when you click contact us in CMS
+
+by default list is not displayed it will ask  you for station
+
+
+
+on click will open list of station with drag and drop to navigate list items
+
+
+
+On front end contact us page it will display as per sorting",,Aug Sprint 2025,,,,,
+Task,TE-1492,66914,deep linking,Junaid Hayat,61d2a6f17c6f980070339fc9,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 1:19 PM,06/Aug/25 1:19 PM,,,,July 2025,,,,,
+Task,TE-1491,66913,create logo with required resolutions,Waleed Zafar,712020:936b7f26-f5be-492d-a818-4cddfc42e002,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 1:16 PM,07/Aug/25 6:49 PM,,,,July 2025,,,,,
+Task,TE-1490,66912,take screenshots of android and iOS app,,,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 1:16 PM,06/Aug/25 1:16 PM,,,,July 2025,,,,,
+Task,TE-1489,66911,privacy page,Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 1:15 PM,06/Aug/25 1:15 PM,,"dynamic
+
+link should be on footer",,July 2025,,,,,
+Bug,TE-1488,66910,Delete account API,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,Review,,06/Aug/25 1:14 PM,08/Aug/25 4:40 PM,,,,July 2025,,,,,
+Task,TE-1487,66909,delete account feature,Junaid Hayat,61d2a6f17c6f980070339fc9,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 1:14 PM,06/Aug/25 1:14 PM,,,,July 2025,,,,,
+Task,TE-1486,66908,force update need to be impemented,Junaid Hayat,61d2a6f17c6f980070339fc9,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 1:14 PM,06/Aug/25 1:14 PM,,,,July 2025,,,,,
+Task,TE-1485,66907,Dispute is not working,Junaid Hayat,61d2a6f17c6f980070339fc9,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 1:10 PM,06/Aug/25 1:10 PM,,,,July 2025,,,,,
+Task,TE-1484,66903,upload resume not required for TR,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,InBuild,,06/Aug/25 12:48 PM,06/Aug/25 5:01 PM,,"upload resume is not required for TR and organization
+
+upload cv not required of TR",3600,July 2025,,,3600,3600,0
+Task,TE-1483,66901,Final milestone email,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,In Progress,,06/Aug/25 12:46 PM,08/Aug/25 4:53 PM,,,,July 2025,,,,,
+Task,TE-1482,66900,Fund milestone email is not send to TE,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,In Progress,,06/Aug/25 12:46 PM,08/Aug/25 4:53 PM,,,,July 2025,,,,,
+Task,TE-1481,66898,review email is not send to TE,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,In Progress,,06/Aug/25 12:45 PM,08/Aug/25 4:53 PM,,,,July 2025,,,,,
+Task,TE-1480,66897,Milestone approved email to TR,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,In Progress,,06/Aug/25 12:43 PM,08/Aug/25 4:53 PM,,No email recieved  to TR when milestone is approved,,July 2025,,,,,
+Task,TE-1479,66892,resend proposal on rejection,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:38 PM,06/Aug/25 12:38 PM,,"TE cant resent proposal if he is rejected 
+
+If proposal rejected by TR,TE should't be able to sent contract to Tx",,July 2025,,,,,
+Task,TE-1478,66889,withdrawl dispute,Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:35 PM,06/Aug/25 12:35 PM,,"TE or TR who has create dispute can withdraw as well.
+
+
+
+add a button to withdrawl dispute
+
+
+
+There should be a process for dispute widthdrawal, on TX and TR side. IF they Verbly agree on a specific mutal resoultion they should be able to widthdraw dispute and continue with task.",,July 2025,,,,,
+Task,TE-1477,66886,withdrawl dispute,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:35 PM,06/Aug/25 12:35 PM,,"TE or TR who has create dispute can withdraw as well.
+
+
+
+add a button to withdrawl dispute
+
+
+
+There should be a process for dispute widthdrawal, on TX and TR side. IF they Verbly agree on a specific mutal resoultion they should be able to widthdraw dispute and continue with task.",,July 2025,,,,,
+Task,TE-1476,66884,Withdrawl dispute from frontend,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,In Progress,,06/Aug/25 12:34 PM,08/Aug/25 10:48 AM,,"TE or TR who has create dispute can withdraw as well.
+
+
+
+add a button to withdrawl dispute
+
+
+
+There should be a process for dispute widthdrawal, on TX and TR side. IF they Verbly agree on a specific mutal resoultion they should be able to widthdraw dispute and continue with task.",,July 2025,,,,,
+Task,TE-1475,66879,one dispute is created against single task.,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:32 PM,06/Aug/25 12:33 PM,,"if TR has created dispute, then TE canot create dispute on same task at that time",,July 2025,,,,,
+Bug,TE-1474,66876,TR and TE shouldnot be able to make final review if there is a dispute in the order.,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,InBuild,,06/Aug/25 12:30 PM,06/Aug/25 5:17 PM,,,2700,July 2025,,,2700,2700,0
+Task,TE-1473,66873,Restriction on 3 or more disputes,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:28 PM,06/Aug/25 12:29 PM,,If Any TE or TR has 3 or more disputes opened he/she shouldn't be able to post or work on new proposals,,July 2025,,,,,
+Bug,TE-1472,66871,Admin should get email / notification that dispute is sumbitted,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:27 PM,06/Aug/25 12:27 PM,,,,July 2025,,,,,
+Bug,TE-1471,66870,notification from TR to TE or TE to TR at time of dispute,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:26 PM,06/Aug/25 12:26 PM,,,,July 2025,,,,,
+Bug,TE-1470,66869,issue in TR submission of milestone button,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,InBuild,,06/Aug/25 12:25 PM,06/Aug/25 5:08 PM,,"milestone succefully submitted, with amount higher than actual order amount. actual amount was 20 miles accepted for 60, it happens if tr presses submit button twice, it doubles the number of milestones leading to amount higer than actual order",5400,July 2025,,,5400,5400,0
+Bug,TE-1469,66868,notification not recieved at time of milestone review recieved,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:22 PM,06/Aug/25 12:22 PM,,,,July 2025,,,,,
+Bug,TE-1468,66867,Notification not recieved at time of escrow and payment released,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:22 PM,06/Aug/25 12:22 PM,,,,July 2025,,,,,
+Bug,TE-1467,66866,notification not recieved at time of HIRE by TR,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:22 PM,06/Aug/25 12:22 PM,,,,July 2025,,,,,
+Bug,TE-1466,66865,notification not recieved at milestone accept,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:21 PM,06/Aug/25 12:21 PM,,,,July 2025,,,,,
+Bug,TE-1465,66864,notification not recieved at time of contract accept,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:21 PM,06/Aug/25 12:21 PM,,,,July 2025,,,,,
+Bug,TE-1464,66863,notification not recieved at time of contract,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:19 PM,06/Aug/25 12:21 PM,,talent requestor sent contract but seller didn't recieve any notifications,,July 2025,,,,,
+Bug,TE-1463,66862,notification not recieved at time of proposal submission to TR,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,In Progress,,06/Aug/25 12:12 PM,07/Aug/25 3:39 PM,,,,July 2025,,,,,
+Bug,TE-1462,66861,Update transcation list and wallet balance,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:08 PM,06/Aug/25 12:10 PM,,"when you add amount in wallet it is not updated immediately 
+also transition list is updated on refresh.
+
+
+
+this should be added without refresh",,July 2025,,,,,
+Task,TE-1461,66857,forget password,Junaid Hayat,61d2a6f17c6f980070339fc9,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:01 PM,06/Aug/25 12:01 PM,,"user will be prompt to enter email address
+
+it will send email (template will be provided by Waleed)
+
+user will click on reset password link
+
+it will open to page with new passwords and confirm password
+
+on confirmation will take you to login page and ask to enter username and password",,July 2025,,,,,
+Task,TE-1460,66856,forget password,Ayesha Muzamil,712020:e2aee84d-e472-4f36-aae1-ab09f8dcc28c,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 12:01 PM,06/Aug/25 12:01 PM,,"user will be prompt to enter email address
+
+it will send email (template will be provided by Waleed)
+
+user will click on reset password link
+
+it will open to page with new passwords and confirm password
+
+on confirmation will take you to login page and ask to enter username and password",,July 2025,,,,,
+Task,TE-1459,66855,forget password,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,InBuild,,06/Aug/25 11:57 AM,08/Aug/25 4:53 PM,,"user will be prompt to enter email address
+
+it will send email (template will be provided by Waleed)
+
+user will click on reset password link
+
+it will open to page with new passwords and confirm password
+
+on confirmation will take you to login page and ask to enter username and password",14400,July 2025,,,14400,14400,0
+Task,TE-1458,66847,wallet deposit email,Tehreem Fatima,62e3c7053780798663d110dc,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 11:49 AM,06/Aug/25 11:49 AM,,,,July 2025,,,,,
+Task,TE-1457,66846,wallet deposit email need to add,Sumbal Latif,624e7595258562006fa840d2,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,06/Aug/25 11:49 AM,06/Aug/25 11:49 AM,,,,July 2025,,,,,
+Task,ES-2454,66822,- need to add auto logout after sometime,Junaid Hayat,61d2a6f17c6f980070339fc9,Abdul Mubeen,62bbe788ec4c0d377f9fb77c,Medium,To Do,,05/Aug/25 10:38 PM,05/Aug/25 10:38 PM,,,,Aug Sprint 2025,,,,,
+Task,ES-2453,66821,- below redline is logout button it's not visible in my phone,Junaid Hayat,61d2a6f17c6f980070339fc9,Abdul Mubeen,62bbe788ec4c0d377f9fb77c,Medium,To Do,,05/Aug/25 10:37 PM,05/Aug/25 10:37 PM,,"!image-20250805-173733.png|width=367,height=823,alt=""image-20250805-173733.png""!",,Aug Sprint 2025,,,,,
+Task,ES-2452,66820,- below redline is logout button it's not visible in my phone,Junaid Hayat,61d2a6f17c6f980070339fc9,Abdul Mubeen,62bbe788ec4c0d377f9fb77c,Medium,To Do,,05/Aug/25 10:37 PM,05/Aug/25 10:37 PM,,,,Aug Sprint 2025,,,,,
+Task,ES-2451,66819,CNIC and email should also auto-complete like the name,Junaid Hayat,61d2a6f17c6f980070339fc9,Abdul Mubeen,62bbe788ec4c0d377f9fb77c,Medium,To Do,,05/Aug/25 10:37 PM,05/Aug/25 10:37 PM,,"!image-20250805-173650.png|width=374,height=827,alt=""image-20250805-173650.png""!",,Aug Sprint 2025,,,,,
+Task,ES-2450,66818,logou botton is not display ,Junaid Hayat,61d2a6f17c6f980070339fc9,Abdul Mubeen,62bbe788ec4c0d377f9fb77c,Medium,To Do,,05/Aug/25 10:36 PM,06/Aug/25 5:10 PM,,"!image-20250805-173431.png|width=391,height=841,alt=""image-20250805-173431.png""!",,Aug Sprint 2025,,,,,
+Sub-task,TEAM-754,66817,Display error message on language selection->Click on Client ->  Meet,Muhammad Haris,63aac380b790087ed7105980,Asma Anum,62417e631da0e1007137f192,Medium,Done,Done,05/Aug/25 5:06 PM,07/Aug/25 3:54 PM,,"*Steps to Reproduce:*
+
+Meet
+
+click on client 
+
+popup appear 
+
+unable to update ->client when language is not added.
+
+[^Teamerage.webm]
+
+*Expected:*
+
+Show error message on language when not selected ",,Phase 2 Sprint 1,,,,,
+Task,ES-2449,66815,how back arrears are calculated,Junaid Hayat,61d2a6f17c6f980070339fc9,Adil Fiaz,6135f4eae2a0d60069a3e23c,Medium,To Do,,05/Aug/25 4:31 PM,06/Aug/25 5:10 PM,,,,Aug Sprint 2025,,,,,
+Sub-task,TEAM-753,66814,Dashboard->client update didn't work,Muhammad Haris,63aac380b790087ed7105980,Asma Anum,62417e631da0e1007137f192,Medium,To Do,,05/Aug/25 3:14 PM,08/Aug/25 12:07 AM,,"Dashboard->Active meets ->Clients ->click to view and update form information
+
+view from details and click on update button 
+
+didn’t work ",,Phase 2 Sprint 1,,,,,
+Task,TMS-902,66811,Add Booking Section in Farm User Modal [Mobile],Sehrish munir,61668b82289a54006a8eb3c5,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,To Do,,05/Aug/25 2:43 PM,06/Aug/25 10:27 AM,,"h2. Description
+
+h2. Description
+
+Include a *Booking* section in the *Farm User modal*. This section should be *read-only* and fetch its data directly from the API to maintain accuracy and prevent manual changes.",7200,TMS Admin stabilization 13,,,,7200,7200
+Task,TMS-901,66810,Add Ventilation Field in Farm User Modal[Mobile],Sehrish munir,61668b82289a54006a8eb3c5,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,To Do,,05/Aug/25 2:41 PM,06/Aug/25 10:27 AM,,,7200,TMS Admin stabilization 13,,,,7200,7200
+Task,TMS-900,66809,Remove Weight Field from Farm User Trucking Request Modal[Mobile],Sehrish munir,61668b82289a54006a8eb3c5,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,05/Aug/25 2:41 PM,06/Aug/25 6:51 PM,,"h2. Description
+
+Please remove the *Weight* field from the *Trucking Request Add Modal* within the *Farm User* section. This field is no longer required as part of the request flow.
+
+!image-20250805-071613.png|width=1365,height=603,alt=""image-20250805-071613.png""!",1800,TMS Admin stabilization 13,,,1800,1800,0
+Task,TMS-899,66808,Display Pending Request Count in Side Tab for All Users[Mobile],Sehrish munir,61668b82289a54006a8eb3c5,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,05/Aug/25 2:39 PM,06/Aug/25 6:51 PM,,"h2. Description
+
+Display the count of pending requests in the side tab of the UI for improved visibility. This count should be shown across all user types, including *Company User*, *Farm User*, and *Depot User*, to ensure consistency in the interface.",7200,TMS Admin stabilization 13,,,7200,7200,0
+Epic,TMS-896,66805,ALL MODULES ,,,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,To Do,,05/Aug/25 2:20 PM,05/Aug/25 2:20 PM,,,,,,,,25200,10800
+Task,TMS-895,66804,Add Booking Section in Farm User Modal [Backend],Azhar Abbass,712020:8519c3ce-2022-4a1d-bcf5-cb56ddff46bb,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,In Progress,,05/Aug/25 2:09 PM,08/Aug/25 10:48 AM,,"h2. Description
+
+Include a *Booking* section in the *Farm User modal*. This section should be *read-only* and fetch its data directly from the API to maintain accuracy and prevent manual changes.",10800,TMS Admin stabilization 13,,,,10800,10800
+Task,TMS-893,66802,Add Ventilation Field in Farm User Modal[Backend],Azhar Abbass,712020:8519c3ce-2022-4a1d-bcf5-cb56ddff46bb,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,In Progress,,05/Aug/25 2:08 PM,06/Aug/25 10:02 AM,,"h2. Description
+
+Add a *Ventilation* field to the *Farm User Trucking Request Modal*. This field should be *non-editable* and must automatically load its data from the API to ensure consistency and accuracy.",3600,TMS Admin stabilization 13,,,,3600,3600
+Task,TMS-892,66801,Display Pending Request Count in Side Tab for All Users[Frontend],Azhar Abbass,712020:8519c3ce-2022-4a1d-bcf5-cb56ddff46bb,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,In Progress,,05/Aug/25 12:50 PM,06/Aug/25 10:02 AM,,"h2. Description
+
+Display the count of pending requests in the side tab of the UI for improved visibility. This count should be shown across all user types, including *Company User*, *Farm User*, and *Depot User*, to ensure consistency in the interface.",10800,TMS Admin stabilization 13,,,,10800,10800
+Task,TMS-891,66800,Display Pending Request Count in Side Tab for All Users[BackEnd],Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,05/Aug/25 12:23 PM,07/Aug/25 9:38 PM,,"h2. Description
+
+Display the count of pending requests in the side tab of the UI for improved visibility. This count should be shown across all user types, including *Company User*, *Farm User*, and *Depot User*, to ensure consistency in the interface.
+",7200,TMS Admin stabilization 13,,,7200,7200,0
+Task,TMS-890,66799,Add Truck Quantity limit,,,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,To Do,,05/Aug/25 12:21 PM,05/Aug/25 2:12 PM,,"h2. Description
+
+Fetch the *total truck quantity* from the API. If it exceeds for any booking with the same booking ID, a *warning* must be displayed.",,,,,,,
+Task,TMS-889,66798,Add  Booking Section in Farm User Modal [Frontend],Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,In Progress,,05/Aug/25 12:19 PM,08/Aug/25 12:01 PM,,"h2. Description
+
+Include a *Booking* section in the *Farm User modal*. This section should be *read-only* and fetch its data directly from the API to maintain accuracy and prevent manual changes.",,TMS Admin stabilization 13,,,,,
+Task,TMS-888,66797,Add Ventilation Field in Farm User Modal[Frontend],Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,In Progress,,05/Aug/25 12:18 PM,08/Aug/25 10:42 AM,,"h2. Description
+
+Add a *Ventilation* field to the *Farm User Trucking Request Modal*. This field should be *non-editable* and must automatically load its data from the API to ensure consistency and accuracy.",,TMS Admin stabilization 13,,,,,
+Task,TMS-887,66796,Remove Weight Field from Farm User Trucking Request Modal,Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,05/Aug/25 12:14 PM,06/Aug/25 2:00 PM,,"h2. Description
+
+Please remove the *Weight* field from the *Trucking Request Add Modal* within the *Farm User* section. This field is no longer required as part of the request flow.
+
+!image-20250805-071613.png|width=1365,height=603,alt=""image-20250805-071613.png""!",1200,TMS Admin stabilization 13,,,1200,1200,0
+Sub-task,TEAM-752,66740,Updates Admin and View again  ->Reset organization-> Admin-> user Management,Aziz Ur Rehman,712020:9e8dcb4e-028b-4a5f-847e-e358570914ee,Asma Anum,62417e631da0e1007137f192,Medium,To Do,,04/Aug/25 5:48 PM,07/Aug/25 1:09 PM,,"*Steps to reproduce:*
+
+user management-> Admin 
+
+edit admin → edit email and click to update 
+
+asked to add organization-> now add organization from dropdown and *update* will work fine
+
+view to edit again ->org from  dropdown shows empty that was added previously ",,Phase 2 Sprint 1,,,,,
+Sub-task,TEAM-751,66738,Add meet button didn't work ,Aziz Ur Rehman,712020:9e8dcb4e-028b-4a5f-847e-e358570914ee,Asma Anum,62417e631da0e1007137f192,Medium,Done,Done,04/Aug/25 5:36 PM,08/Aug/25 3:28 PM,,"!image-20250804-123622.png|width=1510,height=760,alt=""image-20250804-123622.png""!
+
+!image-20250804-123652.png|width=1507,height=763,alt=""image-20250804-123652.png""!
+
+*Steps* 
+
+Add meet from client screen ->added data ->add meeti didn’t work ",,Phase 2 Sprint 1,,,,,
+Sub-task,TEAM-750,66734,Dropdown is empty on stage->Filters -> Meet ,Muhammad Haris,63aac380b790087ed7105980,Asma Anum,62417e631da0e1007137f192,Medium,Done,Done,04/Aug/25 5:27 PM,05/Aug/25 5:30 PM,,"!image-20250804-122802.png|width=1482,height=715,alt=""image-20250804-122802.png""!
+
+*Steps* 
+
+dropdown is empty for stage (filter)-> Added in Meet ",,Phase 2 Sprint 1,,,,,
+Sub-task,TEAM-749,66723,Add Client ->Select Multiple languages ->check display from table  ,Muhammad Haris,63aac380b790087ed7105980,Asma Anum,62417e631da0e1007137f192,Medium,Done,Done,04/Aug/25 4:56 PM,05/Aug/25 3:58 PM,,"!image-20250804-115709.png|width=1504,height=722,alt=""image-20250804-115709.png""!
+
+Display should be correctly managed on table .",,Phase 2 Sprint 1,,,3600,,0
+Sub-task,TEAM-748,66720,login as Admin ->shows error on screen,Aziz Ur Rehman,712020:9e8dcb4e-028b-4a5f-847e-e358570914ee,Asma Anum,62417e631da0e1007137f192,Medium,Done,Done,04/Aug/25 4:46 PM,07/Aug/25 3:46 PM,,"!image-20250804-114615.png|width=1474,height=838,alt=""image-20250804-114615.png""!
+
+*Steps ;*
+
+Login as Admin ,
+
+[muftiadmin1@gmail.com|mailto:muftiadmin1@gmail.com]
+Abc12345@1
+
+Shows error on Screen 
+
+*Expected:*
+
+login should work smoothly, should not display error after user loged in ",,Phase 2 Sprint 1,,,,,
+Task,TMS-886,66718,The total count of completed requests is not updating In Farm user,Azhar Abbass,712020:8519c3ce-2022-4a1d-bcf5-cb56ddff46bb,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,04/Aug/25 4:44 PM,06/Aug/25 10:02 AM,,"h2. Description
+
+In the *Farm User dashboard*, the *count of completed requests* is not displaying at all. Even after completing several requests, the dashboard does not show any count, leaving the section blank or at zero. This makes it difficult for users to track progress and verify how many requests have been completed. The issue needs to be fixed so that the count updates and displays correctly based on the completed status of requests.
+
+h2. ",3600,TMS Admin stabilization 13,,,3600,3600,0
+Task,TMS-885,66717,Login Restricted for Inactive Users by Admin[Frontend ],Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,04/Aug/25 4:39 PM,07/Aug/25 9:25 PM,,"h2. Description
+
+If the Company User or Farm User account is marked as inactive from the admin panel, they will not be able to log in, regardless of their previous status. Only users whose status is set to 'active' by the admin can successfully log in to the system.",3600,TMS Admin stabilization 13,,,3600,3600,0
+Sub-task,TEAM-747,66716,Login as ISA ->Agent Stats screen is not visible ,Muhammad Haris,63aac380b790087ed7105980,Asma Anum,62417e631da0e1007137f192,Medium,Done,Done,04/Aug/25 4:39 PM,05/Aug/25 3:10 PM,,"ISA
+[isa2233@gmail.com|mailto:isa2233@gmail.com]
+
+!image-20250804-113958.png|width=1529,height=510,alt=""image-20250804-113958.png""!
+
+*Expected Results:*
+
+If Agent - All Meet types he was assigned and and showing all time values
+
+ ",,Phase 2 Sprint 1,,,,,
+Sub-task,TEAM-746,66714,Filters empty on Agent stats -> login admin ,Aziz Ur Rehman,712020:9e8dcb4e-028b-4a5f-847e-e358570914ee,Asma Anum,62417e631da0e1007137f192,Medium,Done,Done,04/Aug/25 4:29 PM,07/Aug/25 3:46 PM,,"!image-20250804-112948.png|width=1494,height=682,alt=""image-20250804-112948.png""!
+
+*Steps:*
+
+Login as Admin 
+
+[mufti@gmail.com|mailto:mufti@gmail.com]
+Abc12345@1
+
+view agent stats screen 
+
+filters appears empty 
+
+Expected:
+
+*If Admin* - Drop-down containing Organizations assigned, Drop-down containing Meet types of these Orgs and and showing all time values",,Phase 2 Sprint 1,,,,,
+Task,TMS-884,66711,Login Restricted for Inactive Users by Admin[Backend ],Azhar Abbass,712020:8519c3ce-2022-4a1d-bcf5-cb56ddff46bb,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,04/Aug/25 4:13 PM,05/Aug/25 2:21 PM,,"h2. Description
+
+If the Company User or Farm User account is marked as inactive from the admin panel, they will not be able to log in, regardless of their previous status. Only users whose status is set to 'active' by the admin can successfully log in to the system.",1800,TMS Admin stabilization 13,,,1800,1800,0
+Sub-task,TEAM-745,66698,Change Error message shows duplicate text -> Add ISA  ,Muhammad Haris,63aac380b790087ed7105980,Asma Anum,62417e631da0e1007137f192,Medium,Done,Done,04/Aug/25 3:28 PM,05/Aug/25 3:03 PM,,"!image-20250804-103511.png|width=1408,height=708,alt=""image-20250804-103511.png""!
+
+*Steps to reproduce:*
+
+Add new ISA
+
+Add error message 
+
+*Expected Result:*
+
+Special character is duplicate here",,Phase 2 Sprint 1,,,7200,,0
+Task,TMS-883,66693,Add Truck & Company Filters to Average Waiting Time in Admin Dashboard[Backend],Azhar Abbass,712020:8519c3ce-2022-4a1d-bcf5-cb56ddff46bb,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,04/Aug/25 2:24 PM,06/Aug/25 10:01 AM,,"h2. Description
+
+include Truck and Company filters in the ' *Average Waiting time*' graph on the admin dashboard. This will allow users to filter and analyze trip data more accurately based on specific trucks or companies, making the graph more useful and actionable.
+
+h2. ",7200,TMS Admin stabilization 13,,,7200,7200,0
+Task,TMS-882,66692,Add Truck & Company Filters to Average Waiting Time in Admin Dashboard[Frontend],Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,04/Aug/25 2:23 PM,06/Aug/25 2:34 PM,,"h2. Description
+
+include Truck and Company filters in the ' *Average Waiting time*' graph on the admin dashboard. This will allow users to filter and analyze trip data more accurately based on specific trucks or companies, making the graph more useful and actionable.
+
+h2. ",3600,TMS Admin stabilization 13,,,3600,3600,0
+Task,TMS-881,66691,Add Truck & Company Filters to Average Travel Time in Admin Dashboard[Backend],Azhar Abbass,712020:8519c3ce-2022-4a1d-bcf5-cb56ddff46bb,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,04/Aug/25 2:23 PM,04/Aug/25 3:46 PM,,"h2. Description
+
+include Truck and Company filters in the ' *Average Travel time*' graph on the admin dashboard. This will allow users to filter and analyze trip data more accurately based on specific trucks or companies, making the graph more useful and actionable.
+
+h2. ",7200,TMS Admin stabilization 13,,,7200,7200,0
+Task,TMS-880,66690,Add Truck & Company Filters to Average Travel Time in Admin Dashboard[Frontend],Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,04/Aug/25 2:23 PM,06/Aug/25 2:35 PM,,"h2. Description
+
+include Truck and Company filters in the ' *Average Travel time*' graph on the admin dashboard. This will allow users to filter and analyze trip data more accurately based on specific trucks or companies, making the graph more useful and actionable.
+
+h2. ",3600,TMS Admin stabilization 13,,,3600,3600,0
+Task,TMS-879,66689,Add Truck & Company Filters to Average Weekly Trips Per Truck Graph In Admin Dashboard[FrontEnd],Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,04/Aug/25 2:22 PM,06/Aug/25 2:18 PM,,"h2. Description
+
+include Truck and Company filters in the '*Weekly Average Trips per Truck*' graph on the admin dashboard. This will allow users to filter and analyze trip data more accurately based on specific trucks or companies, making the graph more useful and actionable.
+
+h2. ",3600,TMS Admin stabilization 13,,,3600,3600,0
+Task,TMS-878,66688,Add Truck & Company Filters to Average Weekly Trips per Truck Graph In Admin Dashboard[Backend],Azhar Abbass,712020:8519c3ce-2022-4a1d-bcf5-cb56ddff46bb,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,04/Aug/25 2:21 PM,05/Aug/25 2:16 PM,,"h2. Description
+
+Include Truck and Company filters in the 'Weekly Average Trips per Truck' graph on the admin dashboard. This will allow users to filter and analyze trip data more accurately based on specific trucks or companies, making the graph more useful and actionable.",7200,TMS Admin stabilization 13,,,7200,7200,0
+Bug,TMS-877,66615,Request Status Remains Pending Despite Trip Being Fully Completed,Azhar Abbass,712020:8519c3ce-2022-4a1d-bcf5-cb56ddff46bb,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,01/Aug/25 4:44 PM,04/Aug/25 3:45 PM,,"h2. Description
+
+In the *Depot User* module, during a many-to-many assignment flow, if all requests are accepted except one (which is rejected), and the trip is reassigned and completed, the *Trip Status* updates correctly to *Fully Completed*. However, the overall *Request Status* remains *Pending*, instead of updating to *Accepted*, even though the full process is completed.
+
+h3. *Steps to Reproduce:*
+
+# Log in as a *Depot User*.
+# Create a request and assign it to *multiple companies* (many-to-many scenario).
+# From the assigned companies, have all *accept the request* except one which *rejects* it.
+# Reassign the rejected portion to a different company.
+# Complete the trip assignment, including trucks and drivers.
+# Mark the trip as *Fully Completed*.
+# Return to the request listing and check the *Request Status*.
+
+!image (9)-20250801-114616.png|width=1362,height=513,alt=""image (9)-20250801-114616.png""!",3600,TMS Admin stabilization 12,TMS Admin stabilization 13,,3600,3600,0
+Task,TMS-876,66606,Display Number of Pending Documents[BackEnd],Azhar Abbass,712020:8519c3ce-2022-4a1d-bcf5-cb56ddff46bb,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,01/Aug/25 3:44 PM,04/Aug/25 2:32 PM,,"h2. Description
+
+In the *Document Validation* section, there should be a *visible count* indicating the total number of documents available for each entry. This will help users quickly understand how many documents have been submitted or are associated with a particular entity (such as a company, truck, or driver) without having to open each item individually.",7200,TMS Admin stabilization 12,TMS Admin stabilization 13,,7200,7200,0
+Task,TMS-875,66605,Display Number of Pending Documents[FrontEnd],Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,01/Aug/25 3:44 PM,06/Aug/25 2:19 PM,,"h2. Description
+
+In the *Document Validation* section, there should be a *visible count* indicating the total number of documents available for each entry. This will help users quickly understand how many documents have been submitted or are associated with a particular entity (such as a company, truck, or driver) without having to open each item individually.",7200,TMS Admin stabilization 12,TMS Admin stabilization 13,,7200,7200,0
+Task,TMS-874,66604,Display Logged-In User's Name in Profile Section[Frontend],Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,01/Aug/25 3:40 PM,07/Aug/25 9:50 PM,,"h2. Description
+
+In the *Profile* section, the name of the currently signed-in user should be clearly displayed. This helps users quickly identify which account they are logged in with, especially in environments where multiple users may access the system from the same device. Displaying the profile name enhances clarity, reduces confusion, and improves the overall user experience.
+
+!image-20250801-103841.png|width=1358,height=595,alt=""image-20250801-103841.png""!
+
+h2. ",3600,TMS Admin stabilization 12,TMS Admin stabilization 13,,3600,3600,0
+Task,TMS-873,66602,Display Logged-In User's Name in Profile Section[Backend],Azhar Abbass,712020:8519c3ce-2022-4a1d-bcf5-cb56ddff46bb,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,01/Aug/25 3:36 PM,04/Aug/25 2:33 PM,,"h2. Description
+
+In the *Profile* section, the name of the currently signed-in user should be clearly displayed. This helps users quickly identify which account they are logged in with, especially in environments where multiple users may access the system from the same device. Displaying the profile name enhances clarity, reduces confusion, and improves the overall user experience.
+
+h2. 
+
+!image-20250801-103841.png|width=1358,height=595,alt=""image-20250801-103841.png""!",3600,TMS Admin stabilization 12,TMS Admin stabilization 13,,3600,3600,0
+Bug,TMS-872,66599,"No Record Found"" Message Appears Before Trip Details Load In trucking company",Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Review,,01/Aug/25 3:07 PM,08/Aug/25 10:38 AM,,"h2. Description
+
+In the *Trucking Company* module, after assigning trucks and drivers and locking the trip, reopening the modal to start the trip briefly shows *""No record found""* before the actual trip details are displayed. This creates confusion and gives the impression that the data is missing.
+
+h3. *Steps to Reproduce:*
+
+# Log in as a *Trucking Company* user.
+# Go to the request tab *click on truck icon*.
+# Assign *trucks and drivers* to a trip.
+# Lock the trip by clicking the *Lock Trip* button.
+# Reopen the modal to *Start the Trip*.
+# Observe that the modal first displays *""No record found""*, then after a moment, it loads the trip details.
+
+
+
+[https://www.loom.com/share/2150ab59d2be4f00a342a61ff3f246e2?sid=97be702c-a1bd-4b07-8c8d-7ed161b86583|https://www.loom.com/share/2150ab59d2be4f00a342a61ff3f246e2?sid=97be702c-a1bd-4b07-8c8d-7ed161b86583|smart-embed]",3600,TMS Admin stabilization 12,TMS Admin stabilization 13,,3600,3600,0
+Bug,TMS-871,66598,Truck Documentation Validation Appearing Under Company Tab,Azhar Abbass,712020:8519c3ce-2022-4a1d-bcf5-cb56ddff46bb,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Done,Done,01/Aug/25 12:43 PM,04/Aug/25 9:25 AM,,,2700,TMS Admin stabilization 12,,,2700,2700,0
+Bug,TMS-870,66597,Partially Completed Status Not Updating on Rejection[BackEnd],Azhar Abbass,712020:8519c3ce-2022-4a1d-bcf5-cb56ddff46bb,Zia un nisa,712020:8fe4bd75-ed8a-49d0-bf92-d356f3cdc3aa,Medium,Done,Done,01/Aug/25 12:38 PM,04/Aug/25 9:24 AM,,"h2. Description
+
+The status remains as *""Partially Completed""* in the Depot user account, even when all assigned users have completed their tasks—except for one, whose status is marked as *Rejected*. Ideally, the system should not continue showing ""Partially Completed"" if rejection is considered a final state.
+
+h3. *Steps to Reproduce:*
+
+# Log in as a *Depot User*.
+# Create a request and assign it to multiple users.
+# Have all users mark their tasks as *Completed*, except one who marks it as *Rejected*.
+# Go to the *Depot User*  and check the  trip status of the request.
+# Observe that the status remains *""Partially Completed""* instead of reflecting the final state, despite all users taking action.
+
+!image (7)-20250801-074149.png|width=1888,height=697,alt=""image (7)-20250801-074149.png""!",2700,TMS Admin stabilization 12,,,2700,2700,0
+Sub-task,ES-2448,66587," If a person initially applied through a beneficiary and later became entitled through GWL, their application type currently displays ""Beneficiary"" instead of ""GWL."" This needs correction.",Tehreem Fatima,62e3c7053780798663d110dc,Abdul Mubeen,62bbe788ec4c0d377f9fb77c,Medium,To Do,,01/Aug/25 11:37 AM,05/Aug/25 10:31 PM,,,14400,Aug Sprint 2025,,,14400,14400,0
+Bug,TMS-869,66585,Update User Name Column Heading Dynamically Across All Tabs,Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Nimrah Sifat,712020:262420c5-7d45-4f9b-af2f-b52cd9f7a448,Medium,Done,Done,01/Aug/25 11:31 AM,04/Aug/25 9:20 AM,,"*Description:*
+Update the *User Name* column heading in all relevant tabs to reflect the correct entity based on the context:
+
+# *Company Tab* → Column heading should be *Company Name*.
+# *Truck Tab* → Column heading should be *Truck Number*.
+# *Driver Tab* → Column heading should be *Driver Name*
+!image-20250801-063137.png|width=1865,height=865,alt=""image-20250801-063137.png""!
+!image-20250801-063147.png|width=1895,height=866,alt=""image-20250801-063147.png""!",1800,TMS Admin stabilization 12,,,1800,1800,0
+Bug,TMS-868,66584,Inactive Truck with Reason Not Added to Restriction List,Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Nimrah Sifat,712020:262420c5-7d45-4f9b-af2f-b52cd9f7a448,Medium,Done,Done,01/Aug/25 11:26 AM,04/Aug/25 9:20 AM,,"*Description:*
+When the *Admin adds a new truck* and marks it as *Inactive*, after entering a reason:
+
+* The truck is *not added to the restriction list*.
+* Additionally, an error appears stating: *""Reason must be entered in string""*, even though a valid string is provided.
+
+!image-20250801-062809.png|width=1882,height=874,alt=""image-20250801-062809.png""!",2400,TMS Admin stabilization 12,,,2400,2400,0
+Task,ES-2447,66567,add rent room on reservation,Junaid Hayat,61d2a6f17c6f980070339fc9,Abdul Mubeen,62bbe788ec4c0d377f9fb77c,Medium,In Progress,,01/Aug/25 10:31 AM,01/Aug/25 11:13 AM,,,,Aug Sprint 2025,,,,,
+Task,TMS-867,66540,Integrate Audit Type API in Audit Trail Module (Frontend),Aatika Tariq,712020:0f98f1ce-3b04-4f9c-8c76-73d92e01c6fc,Nimrah Sifat,712020:262420c5-7d45-4f9b-af2f-b52cd9f7a448,Medium,Done,Done,01/Aug/25 10:01 AM,04/Aug/25 9:20 AM,,"*Description:*
+
+* Integrate the *Audit Type API* in the *Audit Trail module* to dynamically fetch and display audit types (e.g., Login, Logout, Add Document, Update Document Status…).
+* Ensure the audit type filter dropdown is populated directly from the API response.
+* Selection of an audit type should correctly filter the audit trail records on the frontend.",3600,TMS Admin stabilization 12,,,3600,3600,0
