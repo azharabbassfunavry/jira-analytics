@@ -119,10 +119,15 @@ module.exports = {
       },
     ];
   },
-  getAllAssignee: async function () {
+  getAllAssignee: async function (obj) {
     return await models.JiraData.findAll({
       where: {
         assignee: { [Op.ne]: "" },
+        ...(obj.parentProjectName.length && {
+          parentProjectName: Array.isArray(obj.parentProjectName)
+            ? { [Op.in]: obj.parentProjectName }
+            : obj.parentProjectName,
+        }),
       },
       attributes: ["assignee"],
       group: ["assignee"],
@@ -133,8 +138,10 @@ module.exports = {
     return await models.JiraData.findAll({
       where: {
         projectName: { [Op.ne]: null },
-        ...(obj.parentProjectName && {
-          parentProjectName: { [Op.like]: `%${obj.parentProjectName}%` },
+        ...(obj.parentProjectName.length && {
+          parentProjectName: Array.isArray(obj.parentProjectName)
+            ? { [Op.in]: obj.parentProjectName }
+            : obj.parentProjectName,
         }),
       },
       attributes: ["projectName"],

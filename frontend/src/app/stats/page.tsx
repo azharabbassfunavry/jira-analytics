@@ -188,7 +188,7 @@ export default function StatsPage() {
             <form onSubmit={handleSubmit(onSubmit)} className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <div>
                 <label className="block text-sm font-medium text-gray-700 mb-1">
-                  Parent Project
+                  Segment Name
                 </label>
                 <select
                   {...register("parentProjectName")}

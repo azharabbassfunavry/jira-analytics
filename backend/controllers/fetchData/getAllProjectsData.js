@@ -4,7 +4,7 @@ const { fetchDataService } = require("../../services");
 
 const schema = Joi.object().keys({
   id: Joi.array().items(Joi.number().integer().min(1)),
-  parentProjectName: Joi.string().optional(),
+  parentProjectName: Joi.array().items(Joi.string().allow("").optional()),
   projectName: Joi.string().optional(),
   projectLead: Joi.string().optional(),
   assignee: Joi.string().optional(),

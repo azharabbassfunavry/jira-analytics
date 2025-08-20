@@ -3,7 +3,7 @@ const Joi = require("joi");
 const { statsService } = require("../../services");
 
 const schema = Joi.object().keys({
-  parentProjectName: Joi.string().allow("").optional(),
+  parentProjectName: Joi.array().items(Joi.string().allow("").optional()),
 });
 module.exports = async function getAllProjectsName(req, res, next) {
   try {

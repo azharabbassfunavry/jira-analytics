@@ -64,8 +64,8 @@ export const apiService = {
     return response.data;
   },
 
-  getAllAssignee: async (): Promise<any> =>{
-    const response = await apiClient.post('/getAllAssignee');
+  getAllAssignee: async (parentProjectName: any): Promise<any> =>{
+    const response = await apiClient.post('/getAllAssignee', {parentProjectName});
     return response.data;
   },
   getAllProjectLeads: async (): Promise<any> =>{

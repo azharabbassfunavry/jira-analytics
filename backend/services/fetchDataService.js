@@ -9,7 +9,9 @@ module.exports = {
         id: Array.isArray(obj.id) ? { [Op.in]: obj.id } : obj.id,
       }),
       ...(obj.parentProjectName && {
-        parentProjectName: { [Op.like]: `%${obj.parentProjectName}%` },
+        parentProjectName: Array.isArray(obj.parentProjectName)
+          ? { [Op.in]: obj.parentProjectName }
+          : obj.parentProjectName,
       }),
       ...(obj.projectName && {
         projectName: { [Op.like]: `%${obj.projectName}%` },
@@ -90,7 +92,9 @@ module.exports = {
         id: Array.isArray(obj.id) ? { [Op.in]: obj.id } : obj.id,
       }),
       ...(obj.parentProjectName && {
-        parentProjectName: { [Op.like]: `%${obj.parentProjectName}%` },
+        parentProjectName: Array.isArray(obj.parentProjectName)
+          ? { [Op.in]: obj.parentProjectName }
+          : obj.parentProjectName,
       }),
       ...(obj.projectName && {
         projectName: { [Op.like]: `%${obj.projectName}%` },

@@ -127,7 +127,7 @@ export default function DataPage() {
   const [parentProjectNames, setParentProjectNames] = useState<ProjectNames[]>([]);
   const [allProjectsName, setAllProjectsName] = useState<ProjectNames[]>([]);
   const [allProjectLeads, setAllProjectLeads] = useState<ProjectNames[]>([]);
-  const [selectedProject, setSelectedProject] = useState<string>("");
+  const [selectedProject, setSelectedProject] = useState<any>([]);
   const [allAssignee, setAllAssignee] = useState<ProjectNames[]>([]);
   const [loading, setLoading] = useState(false);
   const [currentPage, setCurrentPage] = useState(1);
@@ -199,7 +199,7 @@ export default function DataPage() {
       const response = await apiService.getAllData(payload);
       const parentProjectResponse = await apiService.getAllParentProjects();
       const projectName = await apiService.getAllProjectsName(selectedProject);
-      const assigneeResponse = await apiService.getAllAssignee();
+      const assigneeResponse = await apiService.getAllAssignee(selectedProject);
       const projectLeads = await apiService.getAllProjectLeads();
       if(parentProjectResponse.data){
         setParentProjectNames(parentProjectResponse.data);
@@ -462,7 +462,14 @@ export default function DataPage() {
 
                 <select
                   {...register("parentProjectName")}
-                  onChange={(e) => setSelectedProject(e.target.value)}
+                  multiple
+                  onChange={
+                    (e) => {
+                      const selected = Array.from(
+                        e.target.selectedOptions,
+                        (option) => option.value
+                      );
+                      setSelectedProject(selected);}}
                   className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                 >
                       <option value="">Select a project</option>

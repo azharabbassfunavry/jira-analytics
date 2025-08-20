@@ -19,16 +19,6 @@ export default function Navigation() {
         UPLOAD FILES
       </Link>
       <Link
-        href="/stats"
-        className={`px-4 py-2 rounded-md text-sm font-medium transition-all duration-200 ${
-          pathname === "/stats"
-            ? "bg-blue-600/90 text-white shadow-lg"
-            : "text-slate-300 hover:text-white hover:bg-slate-700/50 hover:shadow-md"
-        }`}
-      >
-        JIRA STATS
-      </Link>
-      <Link
         href="/data"
         className={`px-4 py-2 rounded-md text-sm font-medium transition-all duration-200 ${
           pathname === "/data"

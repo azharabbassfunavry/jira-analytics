@@ -15,7 +15,7 @@ module.exports = {
     });
   },
   calculateStats: async function (offset, limit, filter) {
-    const totalTickets = await models.JiraData.count("id", {
+    const totalTickets = await models.JiraData.count({
       where: filter,
     });
     const totalTicketsWithDes = await models.JiraData.count({

@@ -31,8 +31,8 @@ module.exports = {
     };
     return await statsRepository.getStats(obj);
   },
-  getAllAssignee: async function () {
-    return await statsRepository.getAllAssignee();
+  getAllAssignee: async function (obj) {
+    return await statsRepository.getAllAssignee(obj);
   },
   getAllProjectLeads: async function () {
     return await statsRepository.getAllProjectLeads();
