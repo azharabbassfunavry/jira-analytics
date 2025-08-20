@@ -458,31 +458,22 @@ export default function DataPage() {
           <div className="mb-6 p-4 bg-gray-50 rounded-lg">
             <form onSubmit={handleSubmit(onSubmit)} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             <div>
-                <FilterField label="Segment Name">
-
-                <select
-                  {...register("parentProjectName")}
-                  multiple
-                  onChange={
-                    (e) => {
-                      const selected = Array.from(
-                        e.target.selectedOptions,
-                        (option) => option.value
-                      );
-                      setSelectedProject(selected);}}
-                  className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
-                >
-                      <option value="">Select a project</option>
-
-                  {parentProjectNames.map((project, index) => (
-                    <option key={index} value={project.parentProjectName}>
-                  {project.parentProjectName}
-                  </option>
-                ))}
-                </select>
-                </FilterField>
-
-              </div>
+      <FilterField label="Segment Name">
+        <Select
+          options={parentProjectNames.map((project) => ({
+            value: project.parentProjectName,
+            label: project.parentProjectName,
+          }))}
+          isMulti
+          placeholder="Select a project"
+          className="w-full"
+          classNamePrefix="react-select"
+          onChange={(selected) =>
+            setSelectedProject(selected ? selected.map((s: any) => s.value) : [])
+          }
+        />
+      </FilterField>
+    </div>
               <div>
                 <label className="block text-sm font-medium text-gray-700 mb-1">
                   Project 

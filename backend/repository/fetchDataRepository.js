@@ -48,12 +48,7 @@ module.exports = {
         ...filter,
       },
     });
-    const totalTicketsNotAssigned = await models.JiraData.count({
-      where: {
-        assignee: { [Op.eq]: null },
-        ...filter,
-      },
-    });
+    const totalTicketsNotAssigned = totalTickets - totalTicketsAssigned;
     const totalTimeEstimate = await models.JiraData.sum("originalEstimate", {
       where: filter,
     });
